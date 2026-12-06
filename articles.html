@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مقالات Shadow Bytes — كل فيديو بينزل على القناة هتلاقي مقالته هنا: الشرح كامل، الفصول، والروابط.">
+<meta property="og:title" content="المقالات | Shadow Bytes — كل ما يخص الذكاء الاصطناعي">
+<meta property="og:description" content="مقالات Shadow Bytes — كل فيديو بينزل على القناة هتلاقي مقالته هنا: الشرح كامل، الفصول، والروابط.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shadowbytes-eg.pages.dev/articles">
+<meta property="og:image" content="https://shadowbytes-eg.pages.dev/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="shadowBytes - eg">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="المقالات | Shadow Bytes — كل ما يخص الذكاء الاصطناعي">
+<meta name="twitter:description" content="مقالات Shadow Bytes — كل فيديو بينزل على القناة هتلاقي مقالته هنا: الشرح كامل، الفصول، والروابط.">
+<meta name="twitter:image" content="https://shadowbytes-eg.pages.dev/assets/og-image.jpg">
+<meta name="theme-color" content="#06231F">
+<link rel="canonical" href="https://shadowbytes-eg.pages.dev/articles">
+<link rel="icon" href="assets/shadowbyteeg-avatar.webp">
+<title>المقالات | Shadow Bytes — كل ما يخص الذكاء الاصطناعي</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "المقالات | Shadow Bytes — كل ما يخص الذكاء الاصطناعي",
+  "description": "مقالات Shadow Bytes — كل فيديو بينزل على القناة هتلاقي مقالته هنا: الشرح كامل، الفصول، والروابط.",
+  "url": "https://shadowbytes-eg.pages.dev/articles",
+  "inLanguage": "ar-EG",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Shadow Bytes",
+    "url": "https://shadowbytes-eg.pages.dev/"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://shadowbytes-eg.pages.dev/articles/muse-video-production-v24",
+        "name": "مهارة واحدة تعمل فيديو موشن جرافيك كامل من غير After Effects | Muse Video Production v2.4"
+      }
+    ]
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF7F0; --surface:#ffffff; --ink:#141413; --muted:#5c665f; --line:#e4ddcd;
+  --emerald:#0F766E; --emerald-deep:#06231F; --emerald-band:#0A2E28;
+  --gold:#C9A227; --gold-deep:#8a6d1a; --gold-soft:#f7ecd0;
+  --red:#B42318;
+  --radius:16px;
+}
+/* ===== Dark mode ===== */
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#081713; --surface:#122B25; --ink:#F3EBD8; --muted:#A7B8AE; --line:#26443A;
+  --emerald:#2DD4BF; --emerald-deep:#0A2E28; --emerald-band:#0D3A31;
+  --gold:#C9A227; --gold-deep:#E3C766; --gold-soft:#2E2A12;
+  --red:#B42318;
+  --radius:16px;
+}
+/* Theme toggle */
+.theme-toggle{flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:19px;line-height:1;padding:0}
+.theme-toggle:hover{border-color:var(--gold);color:var(--gold-deep)}
+.theme-toggle .theme-sun{display:none}
+html[data-theme="dark"] .theme-toggle .theme-moon{display:none}
+html[data-theme="dark"] .theme-toggle .theme-sun{display:inline}
+/* Dark-mode fixes for hardcoded light colors */
+html[data-theme="dark"] .topbar{background:rgba(8,23,19,.96)}
+html[data-theme="dark"] .topnav a:hover,html[data-theme="dark"] .topnav a:focus-visible{background:#1B352D}
+html[data-theme="dark"] .searchbar{background:var(--surface)}
+html[data-theme="dark"] .searchbar input::placeholder{color:#8FA39A}
+html[data-theme="dark"] .search-badge.t-article{background:#123B33;color:#5EEAD4}
+html[data-theme="dark"] .search-badge.t-tutorial{background:#1B352D;color:#D8E8DF}
+html[data-theme="dark"] .search-badge.t-path{background:#2E2A12;color:#E3C766}
+html[data-theme="dark"] .tool-badge.paid{background:#3A1A16;color:#F08070}
+html[data-theme="dark"] .news-form{background:var(--surface)}
+html[data-theme="dark"] .req-form input,html[data-theme="dark"] .req-form textarea{background:var(--surface)}
+html[data-theme="dark"] .req-form input:focus,html[data-theme="dark"] .req-form textarea:focus{box-shadow:0 0 0 3px rgba(45,212,191,.25)}
+html[data-theme="dark"] .newsletter,html[data-theme="dark"] .links-box{border-color:#4A3F1A}
+html[data-theme="dark"] .btn-emerald{color:#06231F}
+html[data-theme="dark"] .btn-emerald:hover{background:#5EEAD4}
+html[data-theme="dark"] .path-steps li::before{color:#06231F}
+html[data-theme="dark"] .newsletter .req-err,html[data-theme="dark"] .news-err{color:#F08070 !important}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;font-size:17px;line-height:1.7;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.4;margin:0}
+a{color:var(--emerald)}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--gold-soft);color:var(--ink)}
+
+/* ===== Header ===== */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(250,247,240,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-family:"IBM Plex Sans Arabic",sans-serif;font-size:21px;font-weight:800;white-space:nowrap}
+.brand img{width:42px;height:42px;border-radius:12px;flex:none}
+.brand em{font-style:normal;color:var(--gold)}
+.topnav{display:flex;align-items:center;gap:2px;margin-inline-start:10px}
+.topnav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15.5px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.topnav a:hover,.topnav a:focus-visible{background:#eef0e6;color:var(--emerald);outline:none}
+.topnav a.current{background:var(--gold-soft);color:var(--gold-deep)}
+.top-actions{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.icon-btn{flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold-deep)}
+.icon-btn svg{width:19px;height:19px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 26px;border-radius:999px;font:700 16px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:#1d2b3a}
+.btn-gold:hover{background:#d9b23a}
+.btn-ghost{border:2px solid rgba(255,255,255,.65);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-emerald{background:var(--emerald);color:#fff}
+.btn-emerald:hover{background:#0d8a7d}
+.btn-sm{padding:9px 20px;font-size:15px}
+.menu-btn{display:none;flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:var(--surface);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.menu-btn span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:var(--paper);padding:8px 24px 14px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:11px 4px;text-decoration:none;color:var(--ink);font-weight:600;border-bottom:1px solid var(--line)}
+.mobile-nav a:last-child{border-bottom:0}
+.mobile-nav a.current{color:var(--gold-deep)}
+.mobile-nav .btn{margin-top:12px;width:100%}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:visible;background:var(--emerald-deep);color:#fff;padding:88px 0 120px}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(720px 380px at 82% -10%,rgba(201,162,39,.22),transparent 62%),
+  radial-gradient(520px 340px at 6% 108%,rgba(15,118,110,.45),transparent 60%);pointer-events:none}
+.hero .wrap{position:relative;text-align:right}
+.hero h1{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:clamp(46px,7.2vw,84px);font-weight:700;line-height:1.35;margin:0;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{max-width:640px;margin:20px 0 0;font-size:20px;line-height:1.8;color:#dce8e2}
+.searchbar{display:flex;align-items:center;gap:8px;max-width:680px;margin-top:34px;background:#fff;border-radius:999px;padding:7px 8px 7px 7px;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.searchbar svg{flex:none;width:22px;height:22px;color:var(--muted);margin-inline-start:14px}
+.searchbar input{flex:1;min-width:0;border:0;outline:none;background:transparent;font:500 18px "IBM Plex Sans Arabic",sans-serif;color:var(--ink)}
+.searchbar input::placeholder{color:#8a978f}
+.searchbar .btn{padding:13px 30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero-note{margin-top:16px;font-size:14.5px;color:#a9beb4}
+
+/* Peeking cards (DeepMind style) */
+.peek{position:relative;z-index:5;margin-top:-72px}
+.peek-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.peek-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 18px 40px rgba(6,35,31,.16);transition:transform .18s ease}
+.peek-card:hover{transform:translateY(-4px)}
+.peek-card .thumb{position:relative}
+.peek-card .thumb .dur{position:absolute;bottom:10px;left:10px;background:rgba(6,35,31,.85);color:#fff;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.peek-card h3{font-size:17.5px;font-weight:700;padding:14px 18px 16px;line-height:1.55}
+
+/* ===== Thumbnails (CSS art — Runway lesson: thumbs carry the color) ===== */
+.thumb{position:relative;aspect-ratio:16/9;display:flex;align-items:flex-end;overflow:hidden}
+.thumb::after{content:"";position:absolute;inset:0;background:radial-gradient(220px 130px at 88% 12%,rgba(255,255,255,.22),transparent 65%)}
+.thumb .word{position:relative;z-index:1;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,40px);line-height:1.25;color:#fff;padding:0 20px 18px}
+.thumb .tag{position:absolute;top:12px;inset-inline-start:12px;z-index:2;background:rgba(255,255,255,.92);color:var(--emerald-deep);font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+.thumb .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.94);display:grid;place-items:center}
+.thumb .play::before{content:"";border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--emerald);margin-inline-start:4px}
+.thumb .dur{position:absolute;bottom:10px;left:10px;z-index:2;background:rgba(6,35,31,.85);color:#fff;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.t-emerald{background:linear-gradient(135deg,#0A2E28,#0F766E 70%,#149a8a)}
+.t-navy{background:linear-gradient(135deg,#101c33,#1e3a5f 65%,#2b5876)}
+.t-plum{background:linear-gradient(135deg,#2e1230,#5b2a4a 65%,#8a4a6e)}
+.t-terra{background:linear-gradient(135deg,#3a1c0e,#8a4b2a 65%,#b06a35)}
+.t-slate{background:linear-gradient(135deg,#16211f,#2f3e46 65%,#4a6a72)}
+.t-gold{background:linear-gradient(135deg,#3d2f06,#8a6d1a 65%,#C9A227)}
+
+/* ===== Sections ===== */
+main{padding-top:0}
+section{padding:72px 0 8px}
+section.dark-band{background:var(--emerald-deep);color:#fff;padding:72px 0;margin-top:72px}
+section.dark-band .kicker{color:var(--gold)}
+section.dark-band h2{color:#fff}
+section.dark-band p.lead2{color:#c4d6cd}
+.sec-head{max-width:760px;margin-bottom:30px}
+.sec-head .kicker{color:var(--gold-deep);font-weight:700;font-size:15px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-top:8px}
+.sec-head p{color:var(--muted);margin:12px 0 0;font-size:18px}
+.sec-head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.more-link{font-weight:700;text-decoration:none;white-space:nowrap}
+.more-link:hover{text-decoration:underline}
+
+/* Category pills */
+.pills{display:flex;gap:10px;flex-wrap:wrap;padding:26px 0 4px}
+.pill{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 20px;font:600 15.5px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;transition:all .15s ease}
+.pill:hover{border-color:var(--gold);color:var(--gold-deep)}
+.pill.active{background:var(--emerald-deep);color:#fff;border-color:var(--emerald-deep)}
+.pill.active:hover{color:#fff}
+
+/* Tutorial grid */
+.tut-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tut-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .18s ease,border-color .18s ease;display:flex;flex-direction:column}
+.tut-card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.tut-card .thumb .word{font-size:clamp(22px,2.6vw,30px)}
+.tut-card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tut-meta{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--muted);flex-wrap:wrap}
+.tut-meta .cat{color:var(--emerald);font-weight:700}
+.badge-new{background:var(--red);color:#fff;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:999px}
+.tut-card h3{font-size:19px;font-weight:700;line-height:1.6}
+.tut-card .foot{margin-top:auto;padding-top:8px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}
+
+/* Paths */
+.path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.path-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;position:relative}
+.path-card.hot{border:2px solid var(--gold)}
+.path-num{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:15px;font-weight:800;color:var(--gold-deep);background:var(--gold-soft);border-radius:999px;padding:4px 14px;display:inline-block}
+.path-card h3{font-size:22px;font-weight:800;margin-top:14px;overflow-wrap:break-word}
+.path-card p{color:var(--muted);margin:10px 0 0}
+.path-steps{list-style:none;padding:0;margin:20px 0 0;counter-reset:ps}
+.path-steps li{counter-increment:ps;position:relative;padding:10px 48px 10px 0;border-top:1px solid var(--line);font-weight:500}
+.path-steps li::before{content:counter(ps);position:absolute;right:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--emerald);color:#fff;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700;font-size:14px;display:grid;place-items:center}
+.path-card .btn{margin-top:22px;width:100%}
+
+/* Most watched (dark band, ranked) */
+.rank-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px}
+.rank-item{display:flex;gap:16px;padding:20px 0;border-top:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff}
+.rank-item .no{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:34px;font-weight:900;color:var(--gold);line-height:1.1;flex:none}
+.rank-item h3{font-size:17.5px;font-weight:700;line-height:1.6}
+.rank-item p{margin:6px 0 0;font-size:14px;color:#a9beb4}
+.rank-item:hover h3{color:var(--gold)}
+
+/* Tools */
+.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tool-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;transition:transform .18s ease,border-color .18s ease}
+.tool-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.tool-top{display:flex;align-items:center;gap:12px}
+.tool-logo{width:48px;height:48px;flex:none;border-radius:12px;display:grid;place-items:center;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:24px;font-weight:900;color:#fff}
+.tool-card h3{font-size:18px;font-weight:800}
+.tool-card p{color:var(--muted);margin:12px 0 0;font-size:15.5px;line-height:1.7}
+.tool-badge{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px;background:var(--gold-soft);color:var(--gold-deep)}
+.tool-badge.paid{background:#fbe9e7;color:var(--red)}
+.l1{background:#0F766E}.l2{background:#5b2a4a}.l3{background:#1e3a5f}.l4{background:#8a4b2a}.l5{background:#2f3e46}.l6{background:#7a5c14}.l7{background:#0A2E28}.l8{background:#3a1c0e}
+
+/* Channel band */
+.channel-band{background:var(--emerald-deep);color:#fff;border-radius:24px;padding:44px 40px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:36px;align-items:center;position:relative;overflow:hidden}
+.channel-band::before{content:"";position:absolute;inset:0;background:radial-gradient(480px 260px at 88% -20%,rgba(201,162,39,.25),transparent 60%);pointer-events:none}
+.channel-band>*{position:relative}
+.channel-band .ch-head{display:flex;align-items:center;gap:16px}
+.channel-band .ch-head img{width:72px;height:72px;border-radius:20px;flex:none}
+.channel-band h2{font-size:clamp(24px,3.4vw,32px);font-weight:800}
+.channel-band h2 em{font-style:normal;color:var(--gold)}
+.channel-band p{color:#c4d6cd;margin:14px 0 0;max-width:520px}
+.channel-band .btn{margin-top:22px}
+.ch-feature{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;display:block;transition:transform .18s ease}
+.ch-feature:hover{transform:translateY(-3px)}
+.ch-feature .body{padding:14px 16px 16px}
+.ch-feature h3{font-size:16.5px;font-weight:700;line-height:1.6}
+.ch-feature p{margin:6px 0 0;font-size:13.5px;color:#a9beb4}
+
+/* News rows (Anthropic style) */
+.news-list{border-top:1px solid var(--line)}
+.news-row{display:flex;gap:20px;align-items:baseline;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.news-row:hover h3{color:var(--emerald)}
+.news-row time{flex:none;width:150px;color:var(--muted);font-size:14.5px}
+.news-row h3{font-size:18px;font-weight:700;line-height:1.6;flex:1}
+.news-row .ntag{flex:none;font-size:13px;font-weight:700;color:var(--gold-deep);background:var(--gold-soft);padding:3px 12px;border-radius:999px}
+
+/* Newsletter */
+.newsletter{background:var(--gold-soft);border:1px solid #e8d9a8;border-radius:24px;padding:44px 40px;text-align:center}
+.newsletter h2{font-size:clamp(24px,3.4vw,32px);font-weight:800}
+.newsletter p{color:var(--muted);margin:10px auto 0;max-width:520px}
+.news-form{display:flex;gap:8px;max-width:520px;margin:26px auto 0;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px}
+.news-form input{flex:1;min-width:0;border:0;outline:none;background:transparent;font:500 16px "IBM Plex Sans Arabic",sans-serif;padding:0 16px;color:var(--ink)}
+.news-form .btn{padding:11px 26px}
+.news-ok{display:none;margin-top:18px;font-weight:700;color:var(--emerald)}
+
+/* Footer */
+footer{margin-top:80px;padding:52px 0 40px;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+.foot-grid h4{font-family:"IBM Plex Sans Arabic",sans-serif;color:var(--ink);margin:0 0 12px;font-size:16.5px}
+.foot-grid a{display:block;color:var(--muted);text-decoration:none;padding:4px 0;font-size:15.5px}
+.foot-grid a:hover{color:var(--emerald)}
+.foot-brand{display:flex;align-items:center;gap:10px;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:20px;font-weight:800;color:var(--ink)}
+.foot-brand img{width:38px;height:38px;border-radius:10px}
+.foot-brand em{font-style:normal;color:var(--gold)}
+.foot-grid p{color:var(--muted);margin:12px 0 0;font-size:15.5px;max-width:320px}
+.rights{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px;text-align:center;color:var(--muted)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:1100px){
+  .icon-btn{display:none}
+}
+@media (max-width:960px){
+  .topnav{display:none}.menu-btn{display:inline-flex}
+  .peek-grid{grid-template-columns:1fr}
+  .tut-grid{grid-template-columns:repeat(2,1fr)}
+  .path-grid{grid-template-columns:1fr}
+  .rank-grid{grid-template-columns:1fr}
+  .tool-grid{grid-template-columns:repeat(2,1fr)}
+  .channel-band{grid-template-columns:1fr;padding:32px 24px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .topbar .wrap{gap:10px;padding-left:16px;padding-right:16px}
+  .brand{font-size:18px;gap:8px}
+  .brand img{width:36px;height:36px}
+  .top-actions{gap:8px}
+  .top-actions .btn-yt{display:none}
+  .hero{padding:60px 0 110px}
+  .searchbar input{font-size:16px}
+  .searchbar .btn{padding:12px 18px}
+  .tut-grid{grid-template-columns:1fr}
+  .tool-grid{grid-template-columns:1fr}
+  .news-row{flex-wrap:wrap;gap:6px}
+  .news-row time{width:auto}
+  .foot-grid{grid-template-columns:1fr}
+  .newsletter{padding:32px 20px}
+  .news-form{flex-direction:column;border-radius:18px}
+  .news-form input{padding:12px 8px}
+  .news-form .btn{width:100%}
+  .btn-yt span{display:none}
+}
+@media (max-width:400px){
+  .searchbar{gap:6px;padding:6px}
+  .searchbar svg{margin-inline-start:8px}
+  .searchbar .btn{padding:12px 14px;font-size:15px}
+  .path-card h3{font-size:20px}
+}
+@media print{.topbar,.hero-actions,.searchbar,.newsletter,.peek{display:none}.hero{background:none;color:#000;padding:20px 0}}
+
+/* ===== Articles listing ===== */
+.icon-btn{display:none}
+.page-hero{background:var(--emerald-deep);color:#fff;padding:56px 0}
+.page-hero h1{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:clamp(36px,5vw,56px);font-weight:700;line-height:1.35}
+.page-hero h1 em{font-style:normal;color:var(--gold)}
+.page-hero p{margin:14px 0 0;color:#dce8e2;font-size:18px;max-width:640px;line-height:1.8}
+.art-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:48px 0 8px}
+.art-cover{display:block;aspect-ratio:16/9;overflow:hidden}
+.art-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.tut-card h3 a{color:inherit;text-decoration:none}
+.art-excerpt{color:var(--muted);font-size:15.5px;line-height:1.7;margin:0}
+.art-soon{border:2px dashed var(--line);background:transparent;box-shadow:none}
+.art-soon .body{align-items:center;text-align:center;justify-content:center;min-height:300px}
+.art-fallback{color:var(--muted);padding:24px 0;font-size:17px}
+.art-soon h3{font-size:20px}
+@media (max-width:960px){.art-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.art-grid{grid-template-columns:1fr;padding:36px 0 8px}}
+</style>
+<script>(function(){try{var t=localStorage.getItem('sb-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){t='dark';}if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+</head>
+<body id="top">
+<header class="topbar">
+  <div class="wrap">
+    <a href="index.html" class="brand"><img src="assets/shadowbyteeg-avatar.webp" alt="Shadow Bytes"><span>shadowBytes <em>- eg</em></span></a>
+    <nav class="topnav" aria-label="التنقل الرئيسي">
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#tutorials">الشروحات</a>
+      <a href="index.html#tools">الأدوات</a>
+      <a href="#news">الأخبار</a>
+      <a href="index.html#channel">القناة</a>
+    </nav>
+    <div class="top-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي"><span class="theme-moon">☾</span><span class="theme-sun">☀</span></button>
+      <button type="button" class="icon-btn" id="search-btn" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <a class="btn btn-gold btn-sm btn-yt" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener"><span>اشترك في القناة</span> ▶</a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="القائمة">
+    <a href="index.html">الرئيسية</a>
+    <a href="index.html#tutorials">الشروحات</a>
+    <a href="index.html#tools">الأدوات</a>
+    <a href="#news">الأخبار</a>
+    <a href="index.html#channel">القناة</a>
+    <a class="btn btn-gold" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة ▶</a>
+  </nav>
+</header>
+<div class="page-hero">
+  <div class="wrap">
+    <h1>المقالات</h1>
+    <p>مقالات — الشرح كامل، الفصول، والروابط لكل فيديو على القناة.</p>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="art-grid" id="art-grid"></div>
+  <article class="tut-card art-soon reveal">
+    <div class="body">
+      <span class="badge-new">قريبًا</span>
+      <h3>مقالات جديدة مع كل فيديو</h3>
+      <p class="art-excerpt">كل فيديو جديد بينزل على القناة هتنزل معاه مقالته هنا — الشرح والفصول والروابط.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/shadowbyteeg-avatar.webp" alt="Shadow Bytes"><span>shadowBytes <em>- eg</em></span></div>
+        <p>كل ما يخص الذكاء الاصطناعي — شروحات تعليمية وأدوات ومسارات تعلم، بالعربي.</p>
+      </div>
+      <div>
+        <h4>الأقسام</h4>
+        <a href="index.html">الرئيسية</a>
+        <a href="index.html#tutorials">الشروحات</a>
+        <a href="index.html#tools">الأدوات</a>
+        <a href="index.html#news">الأخبار</a>
+        <a href="articles.html">المقالات</a>
+      </div>
+      <div>
+        <h4>تعلّم</h4>
+        <a href="index.html#paths">مسارات التعلم</a>
+        <a href="index.html#top-watched">الأكثر مشاهدة</a>
+        <a href="index.html#channel">القناة</a>
+      </div>
+      <div>
+        <h4>القناة</h4>
+        <a href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">يوتيوب — shadowBytes - eg</a>
+        <a href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة</a>
+        <a href="index.html#news">آخر التحديثات</a>
+      </div>
+    </div>
+    <p class="rights" dir="ltr">© 2026 shadowBytes - eg. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+var menuBtn=document.getElementById('menu-btn');
+var mobileNav=document.getElementById('mobile-nav');
+function setMenu(open){
+  if(!mobileNav)return;
+  mobileNav.classList.toggle('open',open);
+  if(menuBtn)menuBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(menuBtn){menuBtn.addEventListener('click',function(){setMenu(!mobileNav.classList.contains('open'));});}
+if(mobileNav){mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+var searchBtn=document.getElementById('search-btn');
+var heroSearch=document.getElementById('hero-search');
+if(searchBtn&&heroSearch){searchBtn.addEventListener('click',function(){heroSearch.scrollIntoView({behavior:'smooth',block:'center'});heroSearch.focus();});}
+document.querySelectorAll('.pill').forEach(function(p){
+  p.addEventListener('click',function(){
+    document.querySelectorAll('.pill').forEach(function(x){x.classList.remove('active');});
+    p.classList.add('active');
+  });
+});
+var newsForm=document.getElementById('news-form');
+var newsOk=document.getElementById('news-ok');
+if(newsForm){newsForm.addEventListener('submit',function(e){e.preventDefault();newsForm.style.display='none';if(newsOk)newsOk.style.display='block';});}
+var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+<script>
+/* بطاقات المقالات من articles.json — نفس المصدر اللي بيغذي الرئيسية.
+   لو الجلب فشل بتظهر رسالة قصيرة بدل صفحة فاضية. */
+(function(){
+  var grid=document.getElementById('art-grid');
+  if(!grid)return;
+  function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+  fetch('/articles.json').then(function(r){if(!r.ok)throw new Error('bad status');return r.json();}).then(function(list){
+    if(!Array.isArray(list)||!list.length)throw new Error('empty');
+    var html='';
+    list.forEach(function(a,i){
+      if(!a||!a.title||!a.url||!a.cover)return;
+      html+='<article class="tut-card reveal in">'
+        +'<a class="art-cover" href="'+esc(a.url)+'"><img src="'+esc(a.cover)+'" alt="'+esc(a.title)+'" loading="lazy"></a>'
+        +'<div class="body">'
+        +'<div class="tut-meta"><span class="cat">'+esc(a.category||'شروحات')+'</span>'+(i===0?'<span class="badge-new">جديد</span>':'')+'<span>'+esc(a.date||'')+'</span></div>'
+        +'<h3><a href="'+esc(a.url)+'">'+esc(a.title)+'</a></h3>'
+        +'<p class="art-excerpt">'+esc(a.excerpt||'')+'</p>'
+        +'<div class="foot"><span>'+esc(a.readTime||'')+'</span><a class="btn btn-emerald btn-sm" href="'+esc(a.url)+'">اقرأ المقالة ←</a></div>'
+        +'</div></article>';
+    });
+    if(!html)throw new Error('empty');
+    grid.innerHTML=html;
+  }).catch(function(){
+    grid.innerHTML='<p class="art-fallback">تعذّر تحميل المقالات دلوقتي — حدّث الصفحة وحاول تاني.</p>';
+  });
+})();
+</script>
+<script>(function(){var btn=document.getElementById('theme-toggle');var root=document.documentElement;function sync(){var d=root.getAttribute('data-theme')==='dark';if(btn){btn.setAttribute('aria-pressed',d?'true':'false');}}function apply(t){if(t==='dark'){root.setAttribute('data-theme','dark');}else{root.removeAttribute('data-theme');}try{localStorage.setItem('sb-theme',t);}catch(e){}try{window.dispatchEvent(new CustomEvent('sb-theme-change',{detail:{theme:t}}));}catch(e){}sync();}if(btn){btn.addEventListener('click',function(){apply(root.getAttribute('data-theme')==='dark'?'light':'dark');});}sync();})();</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e8ff3ba27315439896435540c8ade742"}'></script>
+</body>
+</html>

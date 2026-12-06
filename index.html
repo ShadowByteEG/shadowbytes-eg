@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Shadow Bytes — كل ما يخص الذكاء الاصطناعي: شروحات تعليمية، أدوات، ومسارات تعلم — بالعربي، من المبتدئ للاحتراف.">
+<meta property="og:title" content="Shadow Bytes — كل ما يخص الذكاء الاصطناعي">
+<meta property="og:description" content="شروحات تعليمية عن كل ما يخص الذكاء الاصطناعي — بالعربي، من المبتدئ للاحتراف.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shadowbytes-eg.pages.dev/">
+<meta property="og:image" content="https://shadowbytes-eg.pages.dev/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="shadowBytes - eg">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shadow Bytes — كل ما يخص الذكاء الاصطناعي">
+<meta name="twitter:description" content="شروحات تعليمية عن كل ما يخص الذكاء الاصطناعي — بالعربي، من المبتدئ للاحتراف.">
+<meta name="twitter:image" content="https://shadowbytes-eg.pages.dev/assets/og-image.jpg">
+<meta name="theme-color" content="#06231F">
+<link rel="canonical" href="https://shadowbytes-eg.pages.dev/">
+<link rel="icon" href="assets/shadowbyteeg-avatar.webp">
+<title>Shadow Bytes — كل ما يخص الذكاء الاصطناعي</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Shadow Bytes",
+  "alternateName": "shadowBytes - eg",
+  "description": "Shadow Bytes — كل ما يخص الذكاء الاصطناعي: شروحات تعليمية، أدوات، ومسارات تعلم — بالعربي، من المبتدئ للاحتراف.",
+  "url": "https://shadowbytes-eg.pages.dev/",
+  "inLanguage": "ar-EG",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Shadow Bytes",
+    "url": "https://shadowbytes-eg.pages.dev/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://shadowbytes-eg.pages.dev/assets/shadowbyteeg-logo.webp"
+    },
+    "sameAs": [
+      "https://www.youtube.com/@shadowbytes-eg"
+    ]
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF7F0; --surface:#ffffff; --ink:#141413; --muted:#5c665f; --line:#e4ddcd;
+  --emerald:#0F766E; --emerald-deep:#06231F; --emerald-band:#0A2E28;
+  --gold:#C9A227; --gold-deep:#8a6d1a; --gold-soft:#f7ecd0;
+  --red:#B42318;
+  --radius:16px;
+}
+/* ===== Dark mode ===== */
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#081713; --surface:#122B25; --ink:#F3EBD8; --muted:#A7B8AE; --line:#26443A;
+  --emerald:#2DD4BF; --emerald-deep:#0A2E28; --emerald-band:#0D3A31;
+  --gold:#C9A227; --gold-deep:#E3C766; --gold-soft:#2E2A12;
+  --red:#B42318;
+  --radius:16px;
+}
+/* Theme toggle */
+.theme-toggle{flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:19px;line-height:1;padding:0}
+.theme-toggle:hover{border-color:var(--gold);color:var(--gold-deep)}
+.theme-toggle .theme-sun{display:none}
+html[data-theme="dark"] .theme-toggle .theme-moon{display:none}
+html[data-theme="dark"] .theme-toggle .theme-sun{display:inline}
+/* Dark-mode fixes for hardcoded light colors */
+html[data-theme="dark"] .topbar{background:rgba(8,23,19,.96)}
+html[data-theme="dark"] .topnav a:hover,html[data-theme="dark"] .topnav a:focus-visible{background:#1B352D}
+html[data-theme="dark"] .searchbar{background:var(--surface)}
+html[data-theme="dark"] .searchbar input::placeholder{color:#8FA39A}
+html[data-theme="dark"] .search-badge.t-article{background:#123B33;color:#5EEAD4}
+html[data-theme="dark"] .search-badge.t-tutorial{background:#1B352D;color:#D8E8DF}
+html[data-theme="dark"] .search-badge.t-path{background:#2E2A12;color:#E3C766}
+html[data-theme="dark"] .tool-badge.paid{background:#3A1A16;color:#F08070}
+html[data-theme="dark"] .news-form{background:var(--surface)}
+html[data-theme="dark"] .req-form input,html[data-theme="dark"] .req-form textarea{background:var(--surface)}
+html[data-theme="dark"] .req-form input:focus,html[data-theme="dark"] .req-form textarea:focus{box-shadow:0 0 0 3px rgba(45,212,191,.25)}
+html[data-theme="dark"] .newsletter,html[data-theme="dark"] .links-box{border-color:#4A3F1A}
+html[data-theme="dark"] .btn-emerald{color:#06231F}
+html[data-theme="dark"] .btn-emerald:hover{background:#5EEAD4}
+html[data-theme="dark"] .path-steps li::before{color:#06231F}
+html[data-theme="dark"] .newsletter .req-err,html[data-theme="dark"] .news-err{color:#F08070 !important}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;font-size:17px;line-height:1.7;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.4;margin:0}
+a{color:var(--emerald)}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--gold-soft);color:var(--ink)}
+
+/* ===== Header ===== */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(250,247,240,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-family:"IBM Plex Sans Arabic",sans-serif;font-size:21px;font-weight:800;white-space:nowrap}
+.brand img{width:42px;height:42px;border-radius:12px;flex:none}
+.brand em{font-style:normal;color:var(--gold)}
+.topnav{display:flex;align-items:center;gap:2px;margin-inline-start:10px}
+.topnav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15.5px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.topnav a:hover,.topnav a:focus-visible{background:#eef0e6;color:var(--emerald);outline:none}
+.topnav a.current{background:var(--gold-soft);color:var(--gold-deep)}
+.top-actions{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.icon-btn{flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold-deep)}
+.icon-btn svg{width:19px;height:19px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 26px;border-radius:999px;font:700 16px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:#1d2b3a}
+.btn-gold:hover{background:#d9b23a}
+.btn-ghost{border:2px solid rgba(255,255,255,.65);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-emerald{background:var(--emerald);color:#fff}
+.btn-emerald:hover{background:#0d8a7d}
+.btn-sm{padding:9px 20px;font-size:15px}
+.menu-btn{display:none;flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:var(--surface);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.menu-btn span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:var(--paper);padding:8px 24px 14px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:11px 4px;text-decoration:none;color:var(--ink);font-weight:600;border-bottom:1px solid var(--line)}
+.mobile-nav a:last-child{border-bottom:0}
+.mobile-nav a.current{color:var(--gold-deep)}
+.mobile-nav .btn{margin-top:12px;width:100%}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:visible;background:var(--emerald-deep);color:#fff;padding:88px 0 120px}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(720px 380px at 82% -10%,rgba(201,162,39,.22),transparent 62%),
+  radial-gradient(520px 340px at 6% 108%,rgba(15,118,110,.45),transparent 60%);pointer-events:none}
+.hero .wrap{position:relative;text-align:right}
+.hero h1{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:clamp(46px,7.2vw,84px);font-weight:700;line-height:1.35;margin:0;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{max-width:640px;margin:20px 0 0;font-size:20px;line-height:1.8;color:#dce8e2}
+.searchbar{display:flex;align-items:center;gap:8px;max-width:680px;margin-top:34px;background:#fff;border-radius:999px;padding:7px 8px 7px 7px;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.searchbar svg{flex:none;width:22px;height:22px;color:var(--muted);margin-inline-start:14px}
+.searchbar input{flex:1;min-width:0;border:0;outline:none;background:transparent;font:500 18px "IBM Plex Sans Arabic",sans-serif;color:var(--ink)}
+.searchbar input::placeholder{color:#8a978f}
+.searchbar .btn{padding:13px 30px}
+.searchbar{position:relative}
+.search-results{position:absolute;top:calc(100% + 10px);inset-inline:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 44px rgba(6,35,31,.28);z-index:70;text-align:right;display:none;max-height:360px;overflow-y:auto}
+.search-results.open{display:block}
+.search-result{display:flex;align-items:center;gap:10px;padding:12px 16px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line)}
+.search-result:first-child{border-top:0}
+.search-result:hover,.search-result.active{background:var(--gold-soft)}
+.search-result .sr-title{flex:1;font-weight:600;font-size:15.5px;line-height:1.6}
+.search-badge{flex:none;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--gold-soft);color:var(--gold-deep);white-space:nowrap}
+.search-badge.t-article{background:#e6f2f0;color:var(--emerald)}
+.search-badge.t-tutorial{background:#eef0e6;color:var(--emerald-deep)}
+.search-badge.t-path{background:#f7ecd0;color:var(--gold-deep)}
+.search-empty{padding:18px 16px;text-align:center;color:var(--muted);font-size:15.5px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero-note{margin-top:16px;font-size:14.5px;color:#a9beb4}
+
+/* Peeking cards (DeepMind style) */
+.peek{position:relative;z-index:5;margin-top:-72px}
+.peek-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.peek-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 18px 40px rgba(6,35,31,.16);transition:transform .18s ease}
+.peek-card:hover{transform:translateY(-4px)}
+.peek-card .thumb{position:relative}
+.peek-card .thumb .dur{position:absolute;bottom:10px;left:10px;background:rgba(6,35,31,.85);color:#fff;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.peek-card h3{font-size:17.5px;font-weight:700;padding:14px 18px 16px;line-height:1.55}
+
+/* ===== Thumbnails (CSS art — Runway lesson: thumbs carry the color) ===== */
+.thumb{position:relative;aspect-ratio:16/9;display:flex;align-items:flex-end;overflow:hidden}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb::after{content:"";position:absolute;inset:0;background:radial-gradient(220px 130px at 88% 12%,rgba(255,255,255,.22),transparent 65%)}
+.thumb .word{position:relative;z-index:1;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,40px);line-height:1.25;color:#fff;padding:0 20px 18px}
+.thumb .tag{position:absolute;top:12px;inset-inline-start:12px;z-index:2;background:rgba(255,255,255,.92);color:var(--emerald-deep);font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+.thumb .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.94);display:grid;place-items:center}
+.thumb .play::before{content:"";border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--emerald);margin-inline-start:4px}
+.thumb .dur{position:absolute;bottom:10px;left:10px;z-index:2;background:rgba(6,35,31,.85);color:#fff;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.t-emerald{background:linear-gradient(135deg,#0A2E28,#0F766E 70%,#149a8a)}
+.t-navy{background:linear-gradient(135deg,#101c33,#1e3a5f 65%,#2b5876)}
+.t-plum{background:linear-gradient(135deg,#2e1230,#5b2a4a 65%,#8a4a6e)}
+.t-terra{background:linear-gradient(135deg,#3a1c0e,#8a4b2a 65%,#b06a35)}
+.t-slate{background:linear-gradient(135deg,#16211f,#2f3e46 65%,#4a6a72)}
+.t-gold{background:linear-gradient(135deg,#3d2f06,#8a6d1a 65%,#C9A227)}
+
+/* ===== Sections ===== */
+main{padding-top:0}
+section{padding:72px 0 8px}
+section.dark-band{background:var(--emerald-deep);color:#fff;padding:72px 0;margin-top:72px}
+section.dark-band .kicker{color:var(--gold)}
+section.dark-band h2{color:#fff}
+section.dark-band p.lead2{color:#c4d6cd}
+.sec-head{max-width:760px;margin-bottom:30px}
+.sec-head .kicker{color:var(--gold-deep);font-weight:700;font-size:15px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-top:8px}
+.sec-head p{color:var(--muted);margin:12px 0 0;font-size:18px}
+.sec-head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.more-link{font-weight:700;text-decoration:none;white-space:nowrap}
+.more-link:hover{text-decoration:underline}
+
+/* Category pills */
+.pills{display:flex;gap:10px;flex-wrap:wrap;padding:26px 0 4px}
+.pill{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 20px;font:600 15.5px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;transition:all .15s ease}
+.pill:hover{border-color:var(--gold);color:var(--gold-deep)}
+.pill.active{background:var(--emerald-deep);color:#fff;border-color:var(--emerald-deep)}
+.pill.active:hover{color:#fff}
+
+/* Tutorial grid */
+.tut-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tut-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .18s ease,border-color .18s ease;display:flex;flex-direction:column}
+.tut-card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.tut-card .thumb .word{font-size:clamp(22px,2.6vw,30px)}
+.tut-card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tut-meta{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--muted);flex-wrap:wrap}
+.tut-meta .cat{color:var(--emerald);font-weight:700}
+.badge-new{background:var(--red);color:#fff;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:999px}
+.tut-card h3{font-size:19px;font-weight:700;line-height:1.6}
+.tut-card .foot{margin-top:auto;padding-top:8px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}
+.tut-empty{text-align:center;color:var(--muted);font-size:18px;padding:36px 16px;margin:0}
+
+/* Paths */
+.path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.path-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;position:relative}
+.path-card.hot{border:2px solid var(--gold)}
+.path-num{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:15px;font-weight:800;color:var(--gold-deep);background:var(--gold-soft);border-radius:999px;padding:4px 14px;display:inline-block}
+.path-card h3{font-size:22px;font-weight:800;margin-top:14px;overflow-wrap:break-word}
+.path-card p{color:var(--muted);margin:10px 0 0}
+.path-steps{list-style:none;padding:0;margin:20px 0 0;counter-reset:ps}
+.path-steps li{counter-increment:ps;position:relative;padding:10px 48px 10px 0;border-top:1px solid var(--line);font-weight:500}
+.path-steps li::before{content:counter(ps);position:absolute;right:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--emerald);color:#fff;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700;font-size:14px;display:grid;place-items:center}
+.path-card .btn{margin-top:22px;width:100%}
+
+/* Most watched (dark band, ranked) */
+.rank-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px}
+.rank-item{display:flex;gap:16px;padding:20px 0;border-top:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff}
+.rank-item .no{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:34px;font-weight:900;color:var(--gold);line-height:1.1;flex:none}
+.rank-item h3{font-size:17.5px;font-weight:700;line-height:1.6}
+.rank-item p{margin:6px 0 0;font-size:14px;color:#a9beb4}
+.rank-item:hover h3{color:var(--gold)}
+
+/* Tools */
+.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tool-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;transition:transform .18s ease,border-color .18s ease}
+.tool-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.tool-top{display:flex;align-items:center;gap:12px}
+.tool-logo{width:48px;height:48px;flex:none;border-radius:12px;display:grid;place-items:center;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:24px;font-weight:900;color:#fff}
+.tool-card h3{font-size:18px;font-weight:800}
+.tool-card p{color:var(--muted);margin:12px 0 0;font-size:15.5px;line-height:1.7}
+.tool-badge{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px;background:var(--gold-soft);color:var(--gold-deep)}
+.tool-badge.paid{background:#fbe9e7;color:var(--red)}
+.l1{background:#0F766E}.l2{background:#5b2a4a}.l3{background:#1e3a5f}.l4{background:#8a4b2a}.l5{background:#2f3e46}.l6{background:#7a5c14}.l7{background:#0A2E28}.l8{background:#3a1c0e}
+
+/* Channel band */
+.channel-band{background:var(--emerald-deep);color:#fff;border-radius:24px;padding:44px 40px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:36px;align-items:center;position:relative;overflow:hidden}
+.channel-band::before{content:"";position:absolute;inset:0;background:radial-gradient(480px 260px at 88% -20%,rgba(201,162,39,.25),transparent 60%);pointer-events:none}
+.channel-band>*{position:relative}
+.channel-band .ch-head{display:flex;align-items:center;gap:16px}
+.channel-band .ch-head img{width:72px;height:72px;border-radius:20px;flex:none}
+.channel-band h2{font-size:clamp(24px,3.4vw,32px);font-weight:800}
+.channel-band h2 em{font-style:normal;color:var(--gold)}
+.channel-band p{color:#c4d6cd;margin:14px 0 0;max-width:520px}
+.channel-band .btn{margin-top:22px}
+.ch-feature{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;display:block;transition:transform .18s ease}
+.ch-feature:hover{transform:translateY(-3px)}
+.ch-feature .body{padding:14px 16px 16px}
+.ch-feature h3{font-size:16.5px;font-weight:700;line-height:1.6}
+.ch-feature p{margin:6px 0 0;font-size:13.5px;color:#a9beb4}
+
+/* News rows (Anthropic style) */
+.news-list{border-top:1px solid var(--line)}
+.news-row{display:flex;gap:20px;align-items:baseline;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.news-row:hover h3{color:var(--emerald)}
+.news-row time{flex:none;width:150px;color:var(--muted);font-size:14.5px}
+.news-row h3{font-size:18px;font-weight:700;line-height:1.6;flex:1}
+.news-row .ntag{flex:none;font-size:13px;font-weight:700;color:var(--gold-deep);background:var(--gold-soft);padding:3px 12px;border-radius:999px}
+
+/* Newsletter */
+.newsletter{background:var(--gold-soft);border:1px solid #e8d9a8;border-radius:24px;padding:44px 40px;text-align:center}
+.newsletter h2{font-size:clamp(24px,3.4vw,32px);font-weight:800}
+.newsletter p{color:var(--muted);margin:10px auto 0;max-width:520px}
+.news-form{display:flex;gap:8px;max-width:520px;margin:26px auto 0;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px}
+.news-form input{flex:1;min-width:0;border:0;outline:none;background:transparent;font:500 16px "IBM Plex Sans Arabic",sans-serif;padding:0 16px;color:var(--ink)}
+.news-form .btn{padding:11px 26px}
+.news-ok{display:none;margin-top:18px;font-weight:700;color:var(--emerald)}
+
+/* «اطلب شرح» — نفس عيلة النشرة (نفس الحاوية والزر الذهبي/الزمردي)، بحقول مكدّسة */
+.req-form{max-width:520px;margin:26px auto 0;display:flex;flex-direction:column;gap:10px;text-align:right}
+.req-form input,.req-form textarea{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:14px;background:#fff;outline:none;font:500 16px "IBM Plex Sans Arabic",sans-serif;padding:13px 16px;color:var(--ink)}
+.req-form input:focus,.req-form textarea:focus{border-color:var(--emerald);box-shadow:0 0 0 3px rgba(15,118,110,.15)}
+.req-form textarea{min-height:96px;resize:vertical}
+.req-form .btn{width:100%;margin-top:4px}
+.newsletter .req-ok{display:none;margin-top:18px;font-weight:700;color:var(--emerald)}
+.newsletter .req-err{display:none;margin-top:12px;font-weight:700;color:#B42318}
+
+/* Footer */
+footer{margin-top:80px;padding:52px 0 40px;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+.foot-grid h4{font-family:"IBM Plex Sans Arabic",sans-serif;color:var(--ink);margin:0 0 12px;font-size:16.5px}
+.foot-grid a{display:block;color:var(--muted);text-decoration:none;padding:4px 0;font-size:15.5px}
+.foot-grid a:hover{color:var(--emerald)}
+.foot-brand{display:flex;align-items:center;gap:10px;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:20px;font-weight:800;color:var(--ink)}
+.foot-brand img{width:38px;height:38px;border-radius:10px}
+.foot-brand em{font-style:normal;color:var(--gold)}
+.foot-grid p{color:var(--muted);margin:12px 0 0;font-size:15.5px;max-width:320px}
+.rights{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px;text-align:center;color:var(--muted)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:1100px){
+  .icon-btn{display:none}
+}
+@media (max-width:960px){
+  .topnav{display:none}.menu-btn{display:inline-flex}
+  .peek-grid{grid-template-columns:1fr}
+  .tut-grid{grid-template-columns:repeat(2,1fr)}
+  .path-grid{grid-template-columns:1fr}
+  .rank-grid{grid-template-columns:1fr}
+  .tool-grid{grid-template-columns:repeat(2,1fr)}
+  .channel-band{grid-template-columns:1fr;padding:32px 24px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .topbar .wrap{gap:10px;padding-left:16px;padding-right:16px}
+  .brand{font-size:18px;gap:8px}
+  .brand img{width:36px;height:36px}
+  .top-actions{gap:8px}
+  .top-actions .btn-yt{display:none}
+  .hero{padding:60px 0 110px}
+  .searchbar input{font-size:16px}
+  .searchbar .btn{padding:12px 18px}
+  .tut-grid{grid-template-columns:1fr}
+  .tool-grid{grid-template-columns:1fr}
+  .news-row{flex-wrap:wrap;gap:6px}
+  .news-row time{width:auto}
+  .foot-grid{grid-template-columns:1fr}
+  .newsletter{padding:32px 20px}
+  .news-form{flex-direction:column;border-radius:18px}
+  .news-form input{padding:12px 8px}
+  .news-form .btn{width:100%}
+  .btn-yt span{display:none}
+}
+@media (max-width:400px){
+  .searchbar{gap:6px;padding:6px}
+  .searchbar svg{margin-inline-start:8px}
+  .searchbar .btn{padding:12px 14px;font-size:15px}
+  .path-card h3{font-size:20px}
+}
+@media print{.topbar,.hero-actions,.searchbar,.newsletter,.peek{display:none}.hero{background:none;color:#000;padding:20px 0}}
+</style>
+<script>(function(){try{var t=localStorage.getItem('sb-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){t='dark';}if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="wrap">
+    <a href="#top" class="brand"><img src="assets/shadowbyteeg-avatar.webp" alt="Shadow Bytes"><span>shadowBytes <em>- eg</em></span></a>
+    <nav class="topnav" aria-label="التنقل الرئيسي">
+      <a href="#top" class="current">الرئيسية</a>
+      <a href="#tutorials">الشروحات</a>
+      <a href="#tools">الأدوات</a>
+      <a href="#news">الأخبار</a>
+      <a href="articles.html">المقالات</a>
+      <a href="#channel">القناة</a>
+    </nav>
+    <div class="top-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي"><span class="theme-moon">☾</span><span class="theme-sun">☀</span></button>
+      <button type="button" class="icon-btn" id="search-btn" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <a class="btn btn-gold btn-sm btn-yt" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener"><span>اشترك في القناة</span> ▶</a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="القائمة">
+    <a href="#top" class="current">الرئيسية</a>
+    <a href="#tutorials">الشروحات</a>
+    <a href="#tools">الأدوات</a>
+    <a href="#news">الأخبار</a>
+    <a href="articles.html">المقالات</a>
+    <a href="#channel">القناة</a>
+    <a class="btn btn-gold" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة ▶</a>
+  </nav>
+</header>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>كل ما يخص<br><em>الذكاء الاصطناعي</em></h1>
+    <p class="lead">شروحات تعليمية مبسطة عن كل ما يخص الذكاء الاصطناعي — أدوات، نماذج، ومهارات عملية، من المبتدئ للاحتراف.</p>
+    <form class="searchbar" role="search" onsubmit="return false;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="hero-search" placeholder="ابحث عن شرح…" aria-label="ابحث عن شرح" autocomplete="off" aria-expanded="false" aria-controls="search-results" role="combobox">
+      <button type="submit" class="btn btn-gold">ابحث</button>
+      <div class="search-results" id="search-results" role="listbox" aria-label="نتائج البحث"></div>
+    </form>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#tutorials">شاهد أحدث شرح</a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة ▶</a>
+    </div>
+    <p class="hero-note">شروحات جديدة كل أسبوع — من غير تعقيد، ومن غير إنجليزي إجباري.</p>
+  </div>
+</header>
+
+<div class="wrap peek">
+  <div class="peek-grid" id="peek-grid">
+    <a class="peek-card reveal" href="#tutorials">
+      <div class="thumb t-emerald"><span class="tag">شات جي بي تي</span><span class="play"></span><span class="dur">12:40</span><span class="word">ChatGPT صح</span></div>
+      <h3>إزاي تستخدم ChatGPT صح؟ 7 حيل للمبتدئين</h3>
+    </a>
+    <a class="peek-card reveal" href="#tutorials">
+      <div class="thumb t-terra"><span class="tag">فيديو</span><span class="play"></span><span class="dur">14:02</span><span class="word">فيديو من نص</span></div>
+      <h3>اعمل فيديو كامل من نص واحد بـ Runway</h3>
+    </a>
+    <a class="peek-card reveal" href="#tutorials">
+      <div class="thumb t-plum"><span class="tag">صوت</span><span class="play"></span><span class="dur">08:47</span><span class="word">صوت عربي</span></div>
+      <h3>صوت عربي طبيعي بالذكاء الاصطناعي مع ElevenLabs</h3>
+    </a>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <div class="pills reveal" role="group" aria-label="التصنيفات">
+    <button type="button" class="pill active">الكل</button>
+    <button type="button" class="pill">شات جي بي تي</button>
+    <button type="button" class="pill">توليد صور</button>
+    <button type="button" class="pill">فيديو</button>
+    <button type="button" class="pill">صوت</button>
+    <button type="button" class="pill">أدوات مجانية</button>
+    <button type="button" class="pill">مقارنات</button>
+    <button type="button" class="pill">أخبار</button>
+  </div>
+
+  <section id="tutorials">
+    <div class="sec-head reveal">
+      <div class="kicker">شروحات جديدة</div>
+      <div class="sec-head-row">
+        <h2>أحدث الشروحات</h2>
+        <a class="more-link" href="#tutorials">كل الشروحات ←</a>
+      </div>
+      <p>شرح عملي خطوة بخطوة — جرّب معانا وانت بتتفرج.</p>
+    </div>
+    <div class="tut-grid" id="tut-grid">
+      <a class="tut-card reveal" href="#tutorials" data-cat="شات جي بي تي">
+        <div class="thumb t-emerald"><span class="tag">شات جي بي تي</span><span class="play"></span><span class="dur">12:40</span><span class="word">ChatGPT صح</span></div>
+        <div class="body">
+          <div class="tut-meta"><span class="cat">شات جي بي تي</span><span class="badge-new">جديد</span><span>06 ديسمبر 2026</span></div>
+          <h3>إزاي تستخدم ChatGPT صح؟ 7 حيل للمبتدئين</h3>
+          <div class="foot"><span>مبتدئ</span><span>12:40 دقيقة</span></div>
+        </div>
+      </a>
+      <a class="tut-card reveal" href="#tutorials" data-cat="توليد صور">
+        <div class="thumb t-navy"><span class="tag">توليد صور</span><span class="play"></span><span class="dur">09:15</span><span class="word">صورة سينمائية</span></div>
+        <div class="body">
+          <div class="tut-meta"><span class="cat">توليد صور</span><span>05 ديسمبر 2026</span></div>
+          <h3>حوّل صورتك لصورة سينمائية بـ Midjourney</h3>
+          <div class="foot"><span>مبتدئ</span><span>09:15 دقيقة</span></div>
+        </div>
+      </a>
+      <a class="tut-card reveal" href="#tutorials" data-cat="فيديو">
+        <div class="thumb t-terra"><span class="tag">فيديو</span><span class="play"></span><span class="dur">14:02</span><span class="word">فيديو من نص</span></div>
+        <div class="body">
+          <div class="tut-meta"><span class="cat">فيديو</span><span>04 ديسمبر 2026</span></div>
+          <h3>اعمل فيديو كامل من نص واحد بـ Runway</h3>
+          <div class="foot"><span>متوسط</span><span>14:02 دقيقة</span></div>
+        </div>
+      </a>
+      <a class="tut-card reveal" href="#tutorials" data-cat="صوت">
+        <div class="thumb t-plum"><span class="tag">صوت</span><span class="play"></span><span class="dur">08:47</span><span class="word">صوت عربي</span></div>
+        <div class="body">
+          <div class="tut-meta"><span class="cat">صوت</span><span>03 ديسمبر 2026</span></div>
+          <h3>صوت عربي طبيعي بالذكاء الاصطناعي مع ElevenLabs</h3>
+          <div class="foot"><span>مبتدئ</span><span>08:47 دقيقة</span></div>
+        </div>
+      </a>
+      <a class="tut-card reveal" href="#tutorials" data-cat="بحث">
+        <div class="thumb t-slate"><span class="tag">بحث</span><span class="play"></span><span class="dur">11:23</span><span class="word">بحث ذكي</span></div>
+        <div class="body">
+          <div class="tut-meta"><span class="cat">بحث</span><span>02 ديسمبر 2026</span></div>
+          <h3>Perplexity بدل جوجل؟ جرّبنا البحث الذكي</h3>
+          <div class="foot"><span>متوسط</span><span>11:23 دقيقة</span></div>
+        </div>
+      </a>
+      <a class="tut-card reveal" href="#tutorials" data-cat="مقارنات">
+        <div class="thumb t-gold"><span class="tag">مقارنة</span><span class="play"></span><span class="dur">16:30</span><span class="word">مين أحسن؟</span></div>
+        <div class="body">
+          <div class="tut-meta"><span class="cat">مقارنة</span><span class="badge-new">جديد</span><span>01 ديسمبر 2026</span></div>
+          <h3>Claude vs ChatGPT: مين يكتب أحسن بالعربي؟</h3>
+          <div class="foot"><span>متوسط</span><span>16:30 دقيقة</span></div>
+        </div>
+      </a>
+    </div>
+    <p class="tut-empty" id="tut-empty" hidden>لسه مفيش شروحات في التصنيف ده — جرّب تصنيف تاني</p>
+  </section>
+
+  <section id="paths">
+    <div class="sec-head reveal">
+      <div class="kicker">ابدأ من هنا</div>
+      <h2>مسارات تعلم — من الصفر للاحتراف</h2>
+      <p>مش عارف تبدأ منين؟ امشي على مسار جاهز خطوة بخطوة.</p>
+    </div>
+    <div class="path-grid">
+      <article class="path-card reveal">
+        <span class="path-num">مسار ١ • مبتدئ</span>
+        <h3>ابدأ من الصفر</h3>
+        <p>أول مرة تتعامل مع الذكاء الاصطناعي؟ المسار ده ليك.</p>
+        <ol class="path-steps">
+          <li>إيه هو الذكاء الاصطناعي؟</li>
+          <li>أول محادثة مع ChatGPT</li>
+          <li>توليد أول صورة</li>
+          <li>أول فيديو قصير</li>
+        </ol>
+        <a class="btn btn-emerald" href="paths/start-from-zero.html">ابدأ المسار</a>
+      </article>
+      <article class="path-card hot reveal">
+        <span class="path-num">مسار ٢ • صانع محتوى</span>
+        <h3>اصنع محتوى بالذكاء الاصطناعي</h3>
+        <p>من الفكرة لفيديو جاهز للنشر — بأدوات الذكاء الاصطناعي.</p>
+        <ol class="path-steps">
+          <li>كتابة سكربت بالذكاء الاصطناعي</li>
+          <li>تعليق صوتي عربي طبيعي</li>
+          <li>مونتاج وفيديو جاهز</li>
+          <li>نشر وتحسين الوصول</li>
+        </ol>
+        <a class="btn btn-gold" href="paths/create-content-with-ai.html">ابدأ المسار</a>
+      </article>
+      <article class="path-card reveal">
+        <span class="path-num">مسار ٣ • احتراف</span>
+        <h3>من الاستخدام للاحتراف</h3>
+        <p>للّي جرّب الأساسيات وعايز يشتغل بجدية.</p>
+        <ol class="path-steps">
+          <li>أوامر متقدمة (Prompting)</li>
+          <li>أتمتة الشغل اليومي</li>
+          <li>بناء أدواتك الخاصة</li>
+          <li>مشاريع كاملة من الصفر</li>
+        </ol>
+        <a class="btn btn-emerald" href="paths/from-usage-to-pro.html">ابدأ المسار</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="dark-band" id="top-watched">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker">الأكثر مشاهدة</div>
+        <h2>الشروحات اللي الناس بترجعلها</h2>
+        <p class="lead2">أكتر الشروحات مشاهدة على القناة والموقع.</p>
+      </div>
+      <div class="rank-grid">
+        <a class="rank-item reveal" href="#tutorials"><span class="no">01</span><div><h3>إزاي تستخدم ChatGPT صح؟ 7 حيل للمبتدئين</h3><p>شات جي بي تي • 12:40 دقيقة</p></div></a>
+        <a class="rank-item reveal" href="#tutorials"><span class="no">02</span><div><h3>اعمل فيديو كامل من نص واحد بـ Runway</h3><p>فيديو • 14:02 دقيقة</p></div></a>
+        <a class="rank-item reveal" href="#tutorials"><span class="no">03</span><div><h3>Claude vs ChatGPT: مين يكتب أحسن بالعربي؟</h3><p>مقارنة • 16:30 دقيقة</p></div></a>
+        <a class="rank-item reveal" href="#tutorials"><span class="no">04</span><div><h3>حوّل صورتك لصورة سينمائية بـ Midjourney</h3><p>توليد صور • 09:15 دقيقة</p></div></a>
+        <a class="rank-item reveal" href="#tutorials"><span class="no">05</span><div><h3>Perplexity بدل جوجل؟ جرّبنا البحث الذكي</h3><p>بحث • 11:23 دقيقة</p></div></a>
+        <a class="rank-item reveal" href="#tutorials"><span class="no">06</span><div><h3>صوت عربي طبيعي بالذكاء الاصطناعي مع ElevenLabs</h3><p>صوت • 08:47 دقيقة</p></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="sec-head reveal">
+      <div class="kicker">دليل الأدوات</div>
+      <div class="sec-head-row">
+        <h2>أدوات الذكاء الاصطناعي</h2>
+        <a class="more-link" href="#tools">كل الأدوات ←</a>
+      </div>
+      <p>أهم الأدوات، بيعملوا إيه، ومجاني ولا مدفوع — من غير لف ودوران.</p>
+    </div>
+    <div class="tool-grid">
+      <a class="tool-card reveal" href="tools/chatgpt.html" style="text-decoration:none;color:inherit;display:block"><div class="tool-top"><span class="tool-logo l1">C</span><h3>ChatGPT</h3></div><p>محادثة وكتابة وتحليل — المساعد الأشهر لكل حاجة.</p><span class="tool-badge">مجاني + مدفوع</span></a>
+      <a class="tool-card reveal" href="tools/midjourney.html" style="text-decoration:none;color:inherit;display:block"><div class="tool-top"><span class="tool-logo l2">M</span><h3>Midjourney</h3></div><p>توليد صور فنية واقعية من وصف نصي بسيط.</p><span class="tool-badge paid">مدفوع</span></a>
+      <a class="tool-card reveal" href="tools/runway.html" style="text-decoration:none;color:inherit;display:block"><div class="tool-top"><span class="tool-logo l3">R</span><h3>Runway</h3></div><p>توليد وتحرير فيديو بالذكاء الاصطناعي.</p><span class="tool-badge">مجاني + مدفوع</span></a>
+      <a class="tool-card reveal" href="tools/elevenlabs.html" style="text-decoration:none;color:inherit;display:block"><div class="tool-top"><span class="tool-logo l4">E</span><h3>ElevenLabs</h3></div><p>تعليق صوتي عربي طبيعي بأصوات واقعية.</p><span class="tool-badge">مجاني + مدفوع</span></a>
+      <a class="tool-card reveal" href="tools/perplexity.html" style="text-decoration:none;color:inherit;display:block"><div class="tool-top"><span class="tool-logo l5">P</span><h3>Perplexity</h3></div><p>بحث ذكي بإجابات موثقة بالمصادر.</p><span class="tool-badge">مجاني + مدفوع</span></a>
+      <a class="tool-card reveal" href="tools/claude.html" style="text-decoration:none;color:inherit;display:block"><div class="tool-top"><span class="tool-logo l6">Cl</span><h3>Claude</h3></div><p>كتابة وتحليل وبرمجة — قوي جدًا بالعربي.</p><span class="tool-badge">مجاني + مدفوع</span></a>
+      <a class="tool-card reveal" href="tools/gemini.html" style="text-decoration:none;color:inherit;display:block"><div class="tool-top"><span class="tool-logo l7">G</span><h3>Gemini</h3></div><p>مساعد جوجل متعدد الوسائط — نص وصور وصوت.</p><span class="tool-badge">مجاني + مدفوع</span></a>
+      <a class="tool-card reveal" href="tools/leonardo-ai.html" style="text-decoration:none;color:inherit;display:block"><div class="tool-top"><span class="tool-logo l8">L</span><h3>Leonardo AI</h3></div><p>صور وتصميم وأصول جرافيك جاهزة للاستخدام.</p><span class="tool-badge">مجاني + مدفوع</span></a>
+    </div>
+  </section>
+
+  <section id="channel">
+    <div class="channel-band reveal">
+      <div>
+        <div class="ch-head">
+          <img src="assets/shadowbyteeg-avatar.webp" alt="Shadow Bytes">
+          <h2>تابع الشرح على <em>يوتيوب</em></h2>
+        </div>
+        <p>قناة shadowBytes - eg — شروحات تعليمية عن كل ما يخص الذكاء الاصطناعي، فيديو جديد كل أسبوع. اشترك عشان يوصلك كل جديد.</p>
+        <a class="btn btn-gold" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة ▶</a>
+      </div>
+      <a class="ch-feature" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">
+        <div class="thumb t-emerald"><span class="tag">أحدث فيديو</span><span class="play"></span><span class="dur">12:40</span><span class="word">ChatGPT صح</span></div>
+        <div class="body">
+          <h3>إزاي تستخدم ChatGPT صح؟ 7 حيل للمبتدئين</h3>
+          <p>شاهد على يوتيوب ←</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="sec-head reveal">
+      <div class="kicker">آخر التحديثات</div>
+      <h2>أخبار وتحديثات</h2>
+    </div>
+    <div class="news-list">
+      <a class="news-row reveal" href="#news"><time>06 ديسمبر 2026</time><h3>شرح جديد على القناة: إزاي تستخدم ChatGPT صح؟</h3><span class="ntag">شروحات</span></a>
+      <a class="news-row reveal" href="#news"><time>05 ديسمبر 2026</time><h3>دليل أدوات الذكاء الاصطناعي اتحدّث — 8 أدوات جديدة</h3><span class="ntag">أدوات</span></a>
+      <a class="news-row reveal" href="#news"><time>04 ديسمبر 2026</time><h3>مسار المبتدئ: ابدأ رحلتك في الذكاء الاصطناعي من الصفر</h3><span class="ntag">مسارات</span></a>
+      <a class="news-row reveal" href="#news"><time>03 ديسمبر 2026</time><h3>كل ما يخص الذكاء الاصطناعي — إيه الجديد في الموقع؟</h3><span class="ntag">أخبار</span></a>
+    </div>
+  </section>
+
+  <section id="request">
+    <div class="newsletter reveal">
+      <h2>اطلب شرح</h2>
+      <p>في موضوع نفسك نشرحه؟ ابعت طلبك وهنجهزه في أقرب شرح.</p>
+      <form class="req-form" id="req-form" novalidate>
+        <input type="text" id="req-topic" name="topic" placeholder="إيه الموضوع اللي عايز شرحه؟" aria-label="الموضوع المطلوب شرحه" maxlength="200" required>
+        <input type="text" id="req-name" name="name" placeholder="اسمك (اختياري)" aria-label="الاسم (اختياري)" maxlength="100">
+        <textarea id="req-details" name="details" placeholder="تفاصيل إضافية (اختياري) — إيه اللي محتاج تعرفه بالظبط؟" aria-label="تفاصيل إضافية (اختياري)" maxlength="1000" rows="3"></textarea>
+        <button type="submit" class="btn btn-emerald">ابعت الطلب</button>
+      </form>
+      <p class="req-ok" id="req-ok">تمام! طلبك وصل — هنجهزه في أقرب شرح. ✓</p>
+      <p class="req-err" id="req-err" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="newsletter reveal">
+      <h2>النشرة الأسبوعية</h2>
+      <p>شرح جديد وأداة جديدة كل أسبوع في بريدك — من غير إزعاج.</p>
+      <form class="news-form" id="news-form">
+        <input type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني" required>
+        <button type="submit" class="btn btn-gold">اشترك</button>
+      </form>
+      <p class="news-ok" id="news-ok">تم! هنبعتلك أول نشرة قريب. ✓</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/shadowbyteeg-avatar.webp" alt="Shadow Bytes"><span>shadowBytes <em>- eg</em></span></div>
+        <p>كل ما يخص الذكاء الاصطناعي — شروحات تعليمية وأدوات ومسارات تعلم، بالعربي.</p>
+      </div>
+      <div>
+        <h4>الأقسام</h4>
+        <a href="#top">الرئيسية</a>
+        <a href="#tutorials">الشروحات</a>
+        <a href="#tools">الأدوات</a>
+        <a href="#news">الأخبار</a>
+      </div>
+      <div>
+        <h4>تعلّم</h4>
+        <a href="#paths">مسارات التعلم</a>
+        <a href="#top-watched">الأكثر مشاهدة</a>
+        <a href="#channel">القناة</a>
+      </div>
+      <div>
+        <h4>القناة</h4>
+        <a href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">يوتيوب — shadowBytes - eg</a>
+        <a href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة</a>
+        <a href="#news">آخر التحديثات</a>
+      </div>
+    </div>
+    <p class="rights" dir="ltr">© 2026 shadowBytes - eg. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+var menuBtn=document.getElementById('menu-btn');
+var mobileNav=document.getElementById('mobile-nav');
+function setMenu(open){
+  if(!mobileNav)return;
+  mobileNav.classList.toggle('open',open);
+  if(menuBtn)menuBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(menuBtn){menuBtn.addEventListener('click',function(){setMenu(!mobileNav.classList.contains('open'));});}
+if(mobileNav){mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+var searchBtn=document.getElementById('search-btn');
+var heroSearch=document.getElementById('hero-search');
+if(searchBtn&&heroSearch){searchBtn.addEventListener('click',function(){heroSearch.scrollIntoView({behavior:'smooth',block:'center'});heroSearch.focus();});}
+/* ===== تصفية الشروحات حسب التصنيف =====
+   بتفلتر كل كروت #tut-grid (الثابتة + مقالات articles.json اللي بتتضاف بالـ JS)
+   بمقارنة data-cat مع نص الزرار. «الكل» بيعرض الكل. */
+var tutGrid=document.getElementById('tut-grid');
+var tutEmpty=document.getElementById('tut-empty');
+var currentFilter='الكل';
+function applyTutFilter(cat){
+  if(!tutGrid)return;
+  currentFilter=cat;
+  var visible=0;
+  tutGrid.querySelectorAll('.tut-card').forEach(function(card){
+    var show=(cat==='الكل'||card.getAttribute('data-cat')===cat);
+    card.style.display=show?'':'none';
+    if(show)visible++;
+  });
+  if(tutEmpty)tutEmpty.hidden=visible>0;
+}
+if(tutGrid&&window.MutationObserver){
+  /* كروت المقالات بتتضاف بعد تحميل articles.json — أعيد تطبيق الفلتر الحالي عليها. */
+  new MutationObserver(function(){applyTutFilter(currentFilter);}).observe(tutGrid,{childList:true});
+}
+document.querySelectorAll('.pill').forEach(function(p){
+  p.addEventListener('click',function(){
+    document.querySelectorAll('.pill').forEach(function(x){x.classList.remove('active');});
+    p.classList.add('active');
+    applyTutFilter(p.textContent.trim());
+  });
+});
+/* ============================================================================
+   النشرة البريدية — كود التوصيل الحي (للكوريدينيتور: يتحط في index.html)
+   ============================================================================
+   الاستبدال: الكتلة الحالية في index.html (السطور ~601-603):
+       var newsForm=document.getElementById('news-form');
+       var newsOk=document.getElementById('news-ok');
+       if(newsForm){newsForm.addEventListener('submit',function(e){e.preventDefault();newsForm.style.display='none';if(newsOk)newsOk.style.display='block';});}
+   تتبدّل بالكود ده كله (من `(function(){` لحد `})();`).
+
+   المسار الحي النهارده: Buttondown — POST form-encoded لـ
+   https://buttondown.com/api/emails/embed-subscribe/<username>
+   من غير API key في المتصفح. الإعداد الوحيد: بدّل BUTTONDOWN_USERNAME
+   تحت باسم مستخدم حساب Buttondown (شوف newsletter-SETUP.md).
+   لو الاسم لسه الـ placeholder، الفورم بيطلع رسالة خطأ بدل ما يفبرك نجاح.
+
+   ملحوظة صدق مهمة: الطلب بيتبعت بـ fetch mode:'no-cors' فالرد opaque —
+   وصول الطلب لـ Buttondown (مش قبوله) هو اللي بيعتبر نجاح هنا، وده
+   النمط القياسي للنقطة دي. التأكيد الحقيقي للمشترك هو إيميل الـ
+   double opt-in اللي Buttondown بيبعتهوله بعدها. مفيش نجاح مفبرك:
+   أي فشل شبكة أو إيميل غلط بيطلع رسالة خطأ عربي وبيفضل الفورم ظاهر.
+
+   المسار المستقبلي (لما الـ Pages Function يتنشر — شوف newsletter-SETUP.md):
+   بدّل الـ endpoint والـ fetch بالسطور المعلَّقة في آخر الكود، والنجاح
+   هيبقى مؤكد من رد /api/subscribe نفسه (response.ok).
+   ========================================================================== */
+(function () {
+  /* ▼▼▼ الإعداد الوحيد — بدّلها باسم مستخدم Buttondown ▼▼▼ */
+  var BUTTONDOWN_USERNAME = 'shadowbytes-eg';
+
+  var newsForm = document.getElementById('news-form');
+  var newsOk = document.getElementById('news-ok');
+  if (!newsForm) return;
+  var emailInput = newsForm.querySelector('input[type="email"]');
+  var submitBtn = newsForm.querySelector('button[type="submit"]');
+
+  /* عنصر الخطأ بيتعمل من الجافاسكربت نفسه — مفيش تعديل HTML مطلوب. */
+  var newsErr = document.createElement('p');
+  newsErr.className = 'news-err';
+  newsErr.setAttribute('aria-live', 'polite');
+  newsErr.style.cssText = 'display:none;margin-top:12px;font-weight:700;color:#B42318;';
+  newsForm.insertAdjacentElement('afterend', newsErr);
+
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function showError(msg) {
+    newsErr.textContent = msg;
+    newsErr.style.display = 'block';
+    if (newsOk) newsOk.style.display = 'none';
+  }
+
+  function setBusy(busy) {
+    if (!submitBtn) return;
+    submitBtn.disabled = busy;
+    submitBtn.textContent = busy ? 'جارٍ الاشتراك…' : 'اشترك';
+  }
+
+  newsForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    newsErr.style.display = 'none';
+
+    var email = emailInput ? emailInput.value.trim().toLowerCase() : '';
+    if (!EMAIL_RE.test(email)) {
+      showError('اكتب بريد إلكتروني صحيح عشان نقدر نشتركك.');
+      return;
+    }
+    if (!BUTTONDOWN_USERNAME || BUTTONDOWN_USERNAME === 'BUTTONDOWN_USERNAME') {
+      showError('الاشتراك مش متاح دلوقتي — جرّب تاني قريب.');
+      return;
+    }
+
+    var endpoint =
+      'https://buttondown.com/api/emails/embed-subscribe/' +
+      encodeURIComponent(BUTTONDOWN_USERNAME);
+    setBusy(true);
+    var body = new URLSearchParams({ email: email, embed: '1' });
+    fetch(endpoint, { method: 'POST', mode: 'no-cors', body: body })
+      .then(function () {
+        /* الطلب وصل Buttondown — هيبعت للمشترك إيميل تأكيد (double opt-in). */
+        newsForm.style.display = 'none';
+        if (newsOk) newsOk.style.display = 'block';
+      })
+      .catch(function () {
+        showError('حصلت مشكلة في الاتصال — اتأكد من النت وجرّب تاني.');
+        setBusy(false);
+      });
+  });
+})();
+
+/* ---- المسار المستقبلي: Pages Function (بعد ما يتنشر، شوف newsletter-SETUP.md) ----
+   بدّل الـ fetch اللي فوق بده:
+    fetch('/api/subscribe', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ email: email })
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error('subscribe failed');
+        newsForm.style.display = 'none';
+        if (newsOk) newsOk.style.display = 'block';
+      })
+      .catch(function () {
+        showError('حصلت مشكلة في الاشتراك — جرّب تاني.');
+        setBusy(false);
+      });
+   هنا النجاح مؤكد من رد السيرفر نفسه، مش من وصول الطلب بس.
+-------------------------------------------------------------------------------- */
+var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+<script>
+/* ===== LIVE SEARCH — بحث فوري في الهيرو =====
+   بيدوّر في: مقالات articles.json + شروحات/أدوات/مسارات ثابتة تحت.
+   المطابقة على العنوان + كلمات مفتاحية (عربي/إنجليزي)، بعد تطبيع الحروف العربية. */
+(function(){
+  var input=document.getElementById('hero-search');
+  var box=document.getElementById('search-results');
+  var form=input?input.closest('form'):null;
+  if(!input||!box)return;
+
+  /* --- بيانات ثابتة للبحث (شروحات/أدوات/مسارات) ---
+     الشروحات لسه ملهاش صفحات مستقلة، فاللينك بتاعها لقسمها في الصفحة.
+     صفحات الأدوات (/tools/...) والمسارات (/paths/...) موجودة فعلًا. */
+  var STATIC_ITEMS=[
+    {title:'إزاي تستخدم ChatGPT صح؟ 7 حيل للمبتدئين',url:'#tutorials',type:'شرح',kw:'شات جي بي تي chatgpt شات محادثة حيل مبتدئين ذكاء اصطناعي كتابة'},
+    {title:'حوّل صورتك لصورة سينمائية بـ Midjourney',url:'#tutorials',type:'شرح',kw:'صور صورة سينمائية توليد صور ميدجورني midjourney ذكاء اصطناعي'},
+    {title:'اعمل فيديو كامل من نص واحد بـ Runway',url:'#tutorials',type:'شرح',kw:'فيديو نص runway رانواي مونتاج توليد فيديو ذكاء اصطناعي'},
+    {title:'صوت عربي طبيعي بالذكاء الاصطناعي مع ElevenLabs',url:'#tutorials',type:'شرح',kw:'صوت تعليق صوتي عربي elevenlabs إليفن لابس ذكاء اصطناعي'},
+    {title:'Perplexity بدل جوجل؟ جرّبنا البحث الذكي',url:'#tutorials',type:'شرح',kw:'بحث جوجل perplexity بيربلكسيتي ذكي مصادر ذكاء اصطناعي'},
+    {title:'Claude vs ChatGPT: مين يكتب أحسن بالعربي؟',url:'#tutorials',type:'شرح',kw:'مقارنة كلود شات كتابة عربي claude chatgpt ذكاء اصطناعي'},
+    {title:'ChatGPT',url:'/tools/chatgpt',type:'أداة',kw:'شات جي بي تي chatgpt شات محادثة كتابة ذكاء اصطناعي مساعد'},
+    {title:'Midjourney',url:'/tools/midjourney',type:'أداة',kw:'صور توليد صور ميدجورني midjourney صورة فنية ذكاء اصطناعي'},
+    {title:'Runway',url:'/tools/runway',type:'أداة',kw:'فيديو توليد فيديو runway رانواي مونتاج ذكاء اصطناعي'},
+    {title:'ElevenLabs',url:'/tools/elevenlabs',type:'أداة',kw:'صوت تعليق صوتي عربي elevenlabs إليفن لابس ذكاء اصطناعي'},
+    {title:'Perplexity',url:'/tools/perplexity',type:'أداة',kw:'بحث ذكي جوجل perplexity بيربلكسيتي مصادر ذكاء اصطناعي'},
+    {title:'Claude',url:'/tools/claude',type:'أداة',kw:'كتابة تحليل برمجة عربي كلود claude ذكاء اصطناعي'},
+    {title:'Gemini',url:'/tools/gemini',type:'أداة',kw:'جوجل جيميناي gemini مساعد نص صور صوت ذكاء اصطناعي'},
+    {title:'Leonardo AI',url:'/tools/leonardo-ai',type:'أداة',kw:'صور تصميم جرافيك ليوناردو leonardo أصول ذكاء اصطناعي'},
+    {title:'ابدأ من الصفر',url:'/paths/start-from-zero',type:'مسار',kw:'مبتدئ بداية صفر أول مرة مسار تعلم ذكاء اصطناعي'},
+    {title:'اصنع محتوى بالذكاء الاصطناعي',url:'/paths/create-content-with-ai',type:'مسار',kw:'محتوى صانع محتوى فيديو نشر سكربت مسار ذكاء اصطناعي'},
+    {title:'من الاستخدام للاحتراف',url:'/paths/from-usage-to-pro',type:'مسار',kw:'احتراف متقدم أوامر أتمتة prompting مسار ذكاء اصطناعي'}
+  ];
+
+  /* مقالات articles.json — نفس المصدر اللي بيرسم كروت #tut-grid. */
+  var articles=[];
+  fetch('/articles.json').then(function(r){if(!r.ok)throw new Error('bad status');return r.json();}).then(function(list){
+    if(!Array.isArray(list))return;
+    articles=list.filter(function(a){return a&&a.title&&a.url;}).map(function(a){
+      return {title:a.title,url:a.url,type:'مقالة',kw:(a.category||'')+' '+(a.excerpt||'')};
+    });
+  }).catch(function(){/* البحث بيكمل بالبيانات الثابتة بس */});
+
+  /* تطبيع: أ/إ/آ ← ا، ة ← ه، ى ← ي، شيل التشكيل والتطويل وعلامات الترقيم. */
+  function norm(s){
+    return String(s||'').toLowerCase()
+      .replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')
+      .replace(/[ً-ٖٓ-ٰٟـ]/g,'')
+      .replace(/[^\u0600-\u06FFa-z0-9\s]/g,' ')
+      .replace(/\s+/g,' ').trim();
+  }
+  function search(q){
+    var words=norm(q).split(' ').filter(function(w){return w;});
+    if(!words.length)return [];
+    return articles.concat(STATIC_ITEMS).filter(function(it){
+      var hay=norm(it.title+' '+it.kw);
+      return words.every(function(w){return hay.indexOf(w)!==-1;});
+    }).slice(0,8);
+  }
+  function hide(){
+    box.classList.remove('open');
+    box.innerHTML='';
+    input.setAttribute('aria-expanded','false');
+  }
+  function render(results){
+    box.innerHTML='';
+    if(!results.length){
+      var p=document.createElement('div');
+      p.className='search-empty';
+      p.textContent='مفيش نتيجة مطابقة — جرّب كلمة تانية';
+      box.appendChild(p);
+    }else{
+      results.forEach(function(it){
+        var a=document.createElement('a');
+        a.className='search-result';
+        a.href=it.url;
+        a.setAttribute('role','option');
+        var t=document.createElement('span');
+        t.className='sr-title';
+        t.textContent=it.title;
+        var b=document.createElement('span');
+        b.className='search-badge'+(it.type==='مقالة'?' t-article':it.type==='شرح'?' t-tutorial':it.type==='مسار'?' t-path':'');
+        b.textContent=it.type;
+        a.appendChild(t);
+        a.appendChild(b);
+        box.appendChild(a);
+      });
+    }
+    box.classList.add('open');
+    input.setAttribute('aria-expanded','true');
+  }
+
+  var timer=null;
+  input.addEventListener('input',function(){
+    clearTimeout(timer);
+    timer=setTimeout(function(){
+      var q=input.value.trim();
+      if(!q){hide();return;}
+      render(search(q));
+    },150);
+  });
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){hide();input.blur();}
+  });
+  /* blur بيقفل القايمة؛ التأخير + منع الفوكس في mousedown بيخلّوا الكليك على نتيجة يلحق. */
+  input.addEventListener('blur',function(){setTimeout(hide,150);});
+  box.addEventListener('mousedown',function(e){e.preventDefault();});
+  box.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a'):null;
+    if(a)hide();
+  });
+  document.addEventListener('click',function(e){
+    if(!box.contains(e.target)&&e.target!==input)hide();
+  });
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var q=input.value.trim();
+      if(!q)return;
+      var r=search(q);
+      if(r.length){hide();window.location.href=r[0].url;}
+      else{render(r);}
+    });
+  }
+  window.__shadowBytesSearch=search; /* للاختبار من الكونسول */
+})();
+</script>
+<script>
+/* مقالات حقيقية من articles.json — تظهر فوق كروت الشروحات القادمة
+   وفي التلات كروت تحت الهيرو (أحدث 3 مقالات بدل الكروت الافتراضية).
+   لو الجلب فشل (أوفلاين أو الملف مش موجود) الصفحة بتفضل زي ما هي بالكروت الستة وكروت الهيرو التلاتة. */
+(function(){
+  var grid=document.getElementById('tut-grid');
+  if(!grid)return;
+  function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+  fetch('/articles.json').then(function(r){if(!r.ok)throw new Error('bad status');return r.json();}).then(function(list){
+    if(!Array.isArray(list)||!list.length)return;
+    var html='';
+    list.forEach(function(a){
+      if(!a||!a.title||!a.url||!a.cover)return;
+      html+='<a class="tut-card reveal in" href="'+esc(a.url)+'" data-cat="'+esc(a.category||'شروحات')+'">'
+        +'<div class="thumb"><img src="'+esc(a.cover)+'" alt="'+esc(a.title)+'" loading="lazy"><span class="tag">'+esc(a.category||'شروحات')+'</span><span class="play"></span></div>'
+        +'<div class="body">'
+        +'<div class="tut-meta"><span class="cat">'+esc(a.category||'شروحات')+'</span><span>'+esc(a.date||'')+'</span></div>'
+        +'<h3>'+esc(a.title)+'</h3>'
+        +'<div class="foot"><span>مقالة</span><span>'+esc(a.readTime||'')+'</span></div>'
+        +'</div></a>';
+    });
+    if(html)grid.insertAdjacentHTML('afterbegin',html);
+    /* التلات كروت تحت الهيرو: أحدث 3 مقالات، ولو المقالات أقل من 3 الباقي بيفضل افتراضي. */
+    var peek=document.getElementById('peek-grid');
+    if(peek){
+      var slots=peek.querySelectorAll('.peek-card');
+      list.slice(0,3).forEach(function(a,i){
+        if(!a||!a.title||!a.url||!a.cover)return;
+        if(i>=slots.length)return;
+        var badge=esc(a.duration||a.readTime||'');
+        var card='<a class="peek-card reveal in" href="'+esc(a.url)+'">'
+          +'<div class="thumb"><img src="'+esc(a.cover)+'" alt="'+esc(a.title)+'" loading="lazy"><span class="tag">'+esc(a.category||'شروحات')+'</span><span class="play"></span>'
+          +(badge?'<span class="dur">'+badge+'</span>':'')
+          +'</div><h3>'+esc(a.title)+'</h3></a>';
+        slots[i].outerHTML=card;
+      });
+    }
+  }).catch(function(){/* الصفحة بتفضل بالكروت الستة — مفيش خطأ ظاهر */});
+})();
+</script>
+<script>
+/* ===== «اطلب شرح» — فورم طلب شرح جديد =====
+   المسار الحي النهارده: Formspree — POST JSON لـ
+   https://formspree.io/f/<FORM_ID> مع Accept: application/json،
+   من غير API key في المتصفح. الخطة المجانية: 50 طلب/شهر، والطلبات
+   بتتخزّن في داشبورد Formspree وبتتبعت إيميل لمحمد.
+   الإعداد لمرة واحدة (محمد):
+     1) حساب مجاني على https://formspree.io (بإيميله).
+     2) Create a new form → انسخ الـ Form ID (الحروف اللي بعد /f/ في الـ endpoint).
+     3) بدّل 'FORMSPREE_FORM_ID' تحت بالـ ID الحقيقي.
+   لو الـ ID لسه الـ placeholder، الفورم بيطلع رسالة خطأ بدل ما يفبرك نجاح.
+   النجاح هنا مؤكد من رد Formspree نفسه (JSON فيه ok:true أو success:true)،
+   مش من وصول الطلب بس. أي فشل بيطلع رسالة خطأ عربي وبيفضل الفورم ظاهر.
+
+   المسار المستقبلي: Pages Function (functions/api/request.js + نفس KV بتاع النشرة).
+   لما يتنشر (نفس خطوات النشر بتاعة /api/subscribe في newsletter-SETUP.md)،
+   بدّل الـ fetch بالبلوك المعلَّق في آخر الكود، والنجاح هيبقى مؤكد من رد
+   /api/request نفسه.
+   ========================================================================== */
+(function () {
+  /* ▼▼▼ الإعداد الوحيد — بدّلها بالـ Form ID من Formspree ▼▼▼ */
+  var FORMSPREE_FORM_ID = 'xaejyvbe';
+
+  var reqForm = document.getElementById('req-form');
+  var reqOk = document.getElementById('req-ok');
+  var reqErr = document.getElementById('req-err');
+  if (!reqForm) return;
+  var topicInput = document.getElementById('req-topic');
+  var nameInput = document.getElementById('req-name');
+  var detailsInput = document.getElementById('req-details');
+  var submitBtn = reqForm.querySelector('button[type="submit"]');
+
+  function showError(msg) {
+    if (!reqErr) return;
+    reqErr.textContent = msg;
+    reqErr.style.display = 'block';
+    if (reqOk) reqOk.style.display = 'none';
+  }
+
+  function setBusy(busy) {
+    if (!submitBtn) return;
+    submitBtn.disabled = busy;
+    submitBtn.textContent = busy ? 'جارٍ الإرسال…' : 'ابعت الطلب';
+  }
+
+  reqForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (reqErr) reqErr.style.display = 'none';
+
+    var topic = topicInput ? topicInput.value.trim() : '';
+    if (!topic) {
+      showError('اكتب الموضوع اللي عايز شرحه الأول.');
+      if (topicInput) topicInput.focus();
+      return;
+    }
+    if (!FORMSPREE_FORM_ID || FORMSPREE_FORM_ID === 'FORMSPREE_FORM_ID') {
+      showError('طلب الشرح مش متاح دلوقتي — جرّب تاني قريب.');
+      return;
+    }
+
+    var name = nameInput ? nameInput.value.trim() : '';
+    var details = detailsInput ? detailsInput.value.trim() : '';
+    setBusy(true);
+    fetch('https://formspree.io/f/' + encodeURIComponent(FORMSPREE_FORM_ID), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        topic: topic,
+        name: name,
+        details: details,
+        _subject: 'طلب شرح جديد — Shadow Bytes'
+      })
+    })
+      .then(function (res) {
+        return res.json().then(function (data) { return { res: res, data: data }; });
+      })
+      .then(function (pair) {
+        /* Formspree بيرجع {ok:true} أو {success:true} حسب النسخة — اقبل الاتنين. */
+        if (!pair.res.ok || !pair.data || (pair.data.ok !== true && pair.data.success !== true)) {
+          throw new Error('request failed');
+        }
+        reqForm.style.display = 'none';
+        if (reqOk) reqOk.style.display = 'block';
+      })
+      .catch(function () {
+        showError('حصلت مشكلة في إرسال الطلب — اتأكد من النت وجرّب تاني.');
+        setBusy(false);
+      });
+  });
+})();
+
+/* ---- المسار المستقبلي: Pages Function (بعد ما يتنشر، شوف newsletter-SETUP.md) ----
+   بدّل الـ fetch اللي فوق بده:
+    fetch('/api/request', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ topic: topic, name: name, details: details })
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error('request failed');
+        return res.json();
+      })
+      .then(function (data) {
+        if (!data || data.ok !== true) throw new Error('request failed');
+        reqForm.style.display = 'none';
+        if (reqOk) reqOk.style.display = 'block';
+      })
+      .catch(function () {
+        showError('حصلت مشكلة في إرسال الطلب — اتأكد من النت وجرّب تاني.');
+        setBusy(false);
+      });
+   هنا النجاح مؤكد من رد السيرفر نفسه، ومش محتاج FORMSPREE_FORM_ID خالص.
+-------------------------------------------------------------------------------- */
+</script>
+<script>
+/* ===== «الأكثر مشاهدة» — ترتيب حي من عداد المشاهدات =====
+   المصدر الأول: GET /api/popular (عداد KV — functions/api/view.js + popular.js).
+   لو الـ API مش متاح (404/فشل/قايمة فاضية): ترتيب بديل من حقل views في articles.json.
+   لو الاتنين فشلوا: الكروت الستة الافتراضية بتفضل زي ما هي — الباند عمره ما يفضى.
+   ملحوظة: الـ slugs دي حقيقية دلوقتي (صفحات المسارات موجودة في /paths/...) —
+   لو اتغيّر عنوان مسار، حدّث STATIC_PAGES وPAD_ORDER. */
+(function(){
+  var grid=document.querySelector('#top-watched .rank-grid');
+  if(!grid)return;
+  function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+
+  /* عناوين ثابتة للصفحات اللي مش مقالات (الأدوات + المسارات). */
+  var STATIC_PAGES={
+    '/tools/chatgpt':{title:'ChatGPT',sub:'أداة • دليل الأدوات'},
+    '/tools/midjourney':{title:'Midjourney',sub:'أداة • دليل الأدوات'},
+    '/tools/runway':{title:'Runway',sub:'أداة • دليل الأدوات'},
+    '/tools/elevenlabs':{title:'ElevenLabs',sub:'أداة • دليل الأدوات'},
+    '/tools/perplexity':{title:'Perplexity',sub:'أداة • دليل الأدوات'},
+    '/tools/claude':{title:'Claude',sub:'أداة • دليل الأدوات'},
+    '/tools/gemini':{title:'Gemini',sub:'أداة • دليل الأدوات'},
+    '/tools/leonardo-ai':{title:'Leonardo AI',sub:'أداة • دليل الأدوات'},
+    '/paths/start-from-zero':{title:'ابدأ من الصفر',sub:'مسار • مبتدئ'},
+    '/paths/create-content-with-ai':{title:'اصنع محتوى بالذكاء الاصطناعي',sub:'مسار • صانع محتوى'},
+    '/paths/from-usage-to-pro':{title:'من الاستخدام للاحتراف',sub:'مسار • احتراف'}
+  };
+  /* ترتيب ثابت للتكميل لو المصدر الحي جاب أقل من 3 — عشان الباند يفضل 3 كروت. */
+  var PAD_ORDER=['/tools/chatgpt','/tools/midjourney','/tools/runway','/tools/elevenlabs','/tools/perplexity','/tools/claude','/tools/gemini','/tools/leonardo-ai','/paths/start-from-zero','/paths/create-content-with-ai','/paths/from-usage-to-pro'];
+
+  function resolvePage(path,articles){
+    var i,a;
+    for(i=0;i<articles.length;i++){
+      a=articles[i];
+      if(a&&a.url===path&&a.title){
+        var sub=(a.category||'شروحات');
+        var meta=a.duration||a.readTime||'';
+        return {title:a.title,sub:meta?sub+' • '+meta:sub,url:a.url};
+      }
+    }
+    var s=STATIC_PAGES[path];
+    if(s)return {title:s.title,sub:s.sub,url:path};
+    return null;
+  }
+
+  function render(pages){
+    if(!pages.length)return false;
+    var html='';
+    pages.slice(0,3).forEach(function(p,i){
+      var no=('0'+(i+1)).slice(-2);
+      html+='<a class="rank-item reveal in" href="'+esc(p.url)+'"><span class="no">'+no+'</span><div><h3>'+esc(p.title)+'</h3><p>'+esc(p.sub)+'</p></div></a>';
+    });
+    if(!html)return false;
+    grid.innerHTML=html;
+    return true;
+  }
+
+  /* يبني قايمة الـ 3 من مصدر مرتب (paths)، ويكمّل من articles.json لو نقص،
+     وبعدين من STATIC_PAGES — بس لو articles.json اتحمّل وفيه مقالة واحدة على الأقل.
+     لو مفيش أي مصدر شغال، بيرجع قايمة فاضية والكروت الافتراضية بتفضل. */
+  function buildTop(paths,articles){
+    var pages=[],seen={},i,page;
+    paths=paths.map(function(p){return p.replace(/\.html$/,'');});
+    for(i=0;i<paths.length&&pages.length<3;i++){
+      if(seen[paths[i]])continue;
+      page=resolvePage(paths[i],articles);
+      if(page){seen[paths[i]]=1;pages.push(page);}
+    }
+    if(pages.length<3&&articles.length){
+      var ranked=articles.slice().sort(function(a,b){return (b.views||0)-(a.views||0);});
+      for(i=0;i<ranked.length&&pages.length<3;i++){
+        if(!ranked[i]||!ranked[i].url||seen[ranked[i].url])continue;
+        page=resolvePage(ranked[i].url,articles);
+        if(page){seen[ranked[i].url]=1;pages.push(page);}
+      }
+      for(i=0;i<PAD_ORDER.length&&pages.length<3;i++){
+        if(seen[PAD_ORDER[i]])continue;
+        page=STATIC_PAGES[PAD_ORDER[i]];
+        if(page){seen[PAD_ORDER[i]]=1;pages.push({title:page.title,sub:page.sub,url:PAD_ORDER[i]});}
+      }
+    }
+    return pages;
+  }
+
+  function loadArticles(){
+    return fetch('/articles.json').then(function(r){if(!r.ok)throw new Error('bad status');return r.json();}).then(function(list){
+      return Array.isArray(list)?list.filter(function(a){return a&&a.title&&a.url;}):[];
+    });
+  }
+
+  loadArticles().then(function(articles){
+    return fetch('/api/popular').then(function(r){if(!r.ok)throw new Error('bad status');return r.json();}).then(function(data){
+      var top=(data&&Array.isArray(data.top))?data.top:[];
+      var paths=top.filter(function(t){return t&&typeof t.path==='string';}).map(function(t){return t.path;});
+      if(!paths.length)throw new Error('empty top');
+      render(buildTop(paths,articles));
+    }).catch(function(){
+      /* الـ API مش متاح — الترتيب البديل من حقل views في articles.json. */
+      var ranked=articles.slice().sort(function(a,b){return (b.views||0)-(a.views||0);});
+      var paths=ranked.map(function(a){return a.url;});
+      render(buildTop(paths,articles));
+    });
+  }).catch(function(){/* articles.json نفسه مش متاح — الكروت الافتراضية بتفضل زي ما هي */});
+})();
+</script>
+<script>(function(){var btn=document.getElementById('theme-toggle');var root=document.documentElement;function sync(){var d=root.getAttribute('data-theme')==='dark';if(btn){btn.setAttribute('aria-pressed',d?'true':'false');}}function apply(t){if(t==='dark'){root.setAttribute('data-theme','dark');}else{root.removeAttribute('data-theme');}try{localStorage.setItem('sb-theme',t);}catch(e){}try{window.dispatchEvent(new CustomEvent('sb-theme-change',{detail:{theme:t}}));}catch(e){}sync();}if(btn){btn.addEventListener('click',function(){apply(root.getAttribute('data-theme')==='dark'?'light':'dark');});}sync();})();</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e8ff3ba27315439896435540c8ade742"}'></script>
+</body>
+</html>

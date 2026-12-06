@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مسار «اصنع محتوى بالذكاء الاصطناعي»: من الفكرة لفيديو جاهز للنشر — سكربت مع ChatGPT، صور سينمائية مع Midjourney، فيديو من نص مع Runway، وتعليق صوتي عربي مع ElevenLabs.">
+<meta property="og:title" content="اصنع محتوى بالذكاء الاصطناعي | مسارات التعلم | Shadow Bytes">
+<meta property="og:description" content="مسار «اصنع محتوى بالذكاء الاصطناعي»: من الفكرة لفيديو جاهز للنشر — سكربت مع ChatGPT، صور سينمائية مع Midjourney، فيديو من نص مع Runway، وتعليق صوتي عربي مع ElevenLabs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shadowbytes-eg.pages.dev/paths/create-content-with-ai">
+<meta property="og:image" content="https://shadowbytes-eg.pages.dev/assets/og-image.jpg">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="اصنع محتوى بالذكاء الاصطناعي | مسارات التعلم | Shadow Bytes">
+<meta name="twitter:description" content="مسار «اصنع محتوى بالذكاء الاصطناعي»: من الفكرة لفيديو جاهز للنشر — سكربت مع ChatGPT، صور سينمائية مع Midjourney، فيديو من نص مع Runway، وتعليق صوتي عربي مع ElevenLabs.">
+<meta name="twitter:image" content="https://shadowbytes-eg.pages.dev/assets/og-image.jpg">
+<meta name="theme-color" content="#06231F">
+<link rel="canonical" href="https://shadowbytes-eg.pages.dev/paths/create-content-with-ai">
+<link rel="icon" href="../assets/shadowbyteeg-avatar.webp">
+<title>اصنع محتوى بالذكاء الاصطناعي | مسارات التعلم | Shadow Bytes</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "اصنع محتوى بالذكاء الاصطناعي | مسارات التعلم | Shadow Bytes",
+  "description": "مسار «اصنع محتوى بالذكاء الاصطناعي»: من الفكرة لفيديو جاهز للنشر — سكربت مع ChatGPT، صور سينمائية مع Midjourney، فيديو من نص مع Runway، وتعليق صوتي عربي مع ElevenLabs.",
+  "url": "https://shadowbytes-eg.pages.dev/paths/create-content-with-ai",
+  "inLanguage": "ar-EG",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Shadow Bytes",
+    "url": "https://shadowbytes-eg.pages.dev/"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF7F0; --surface:#ffffff; --ink:#141413; --muted:#5c665f; --line:#e4ddcd;
+  --emerald:#0F766E; --emerald-deep:#06231F; --emerald-band:#0A2E28;
+  --gold:#C9A227; --gold-deep:#8a6d1a; --gold-soft:#f7ecd0;
+  --red:#B42318;
+  --radius:16px;
+}
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#081713; --surface:#122B25; --ink:#F3EBD8; --muted:#A7B8AE; --line:#26443A;
+  --emerald:#2DD4BF; --emerald-deep:#0A2E28; --emerald-band:#0D3A31;
+  --gold:#C9A227; --gold-deep:#E3C766; --gold-soft:#2E2A12;
+  --red:#B42318;
+  --radius:16px;
+}
+html[data-theme="dark"] .topbar{background:rgba(8,23,19,.96)}
+html[data-theme="dark"] .topnav a:hover,html[data-theme="dark"] .topnav a:focus-visible{background:#1B352D}
+html[data-theme="dark"] .links-box{border-color:#4A3F1A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;font-size:17px;line-height:1.7;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.4;margin:0}
+a{color:var(--emerald)}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--gold-soft);color:var(--ink)}
+
+/* ===== Header ===== */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(250,247,240,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-family:"IBM Plex Sans Arabic",sans-serif;font-size:21px;font-weight:800;white-space:nowrap}
+.brand img{width:42px;height:42px;border-radius:12px;flex:none}
+.brand em{font-style:normal;color:var(--gold)}
+.topnav{display:flex;align-items:center;gap:2px;margin-inline-start:10px}
+.topnav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15.5px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.topnav a:hover,.topnav a:focus-visible{background:#eef0e6;color:var(--emerald);outline:none}
+.topnav a.current{background:var(--gold-soft);color:var(--gold-deep)}
+.top-actions{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.icon-btn{flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold-deep)}
+.icon-btn svg{width:19px;height:19px}
+.theme-toggle{flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:19px;line-height:1}
+.theme-toggle:hover{border-color:var(--gold);color:var(--gold-deep)}
+.theme-toggle .theme-sun{display:none}
+html[data-theme="dark"] .theme-toggle .theme-moon{display:none}
+html[data-theme="dark"] .theme-toggle .theme-sun{display:inline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 26px;border-radius:999px;font:700 16px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:#1d2b3a}
+.btn-gold:hover{background:#d9b23a}
+.btn-emerald{background:var(--emerald);color:#fff}
+.btn-emerald:hover{background:#0d8a7d}
+.btn-sm{padding:9px 20px;font-size:15px}
+.menu-btn{display:none;flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:var(--surface);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.menu-btn span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:var(--paper);padding:8px 24px 14px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:11px 4px;text-decoration:none;color:var(--ink);font-weight:600;border-bottom:1px solid var(--line)}
+.mobile-nav a:last-child{border-bottom:0}
+.mobile-nav a.current{color:var(--gold-deep)}
+.mobile-nav .btn{margin-top:12px;width:100%}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:visible;background:var(--emerald-deep);color:#fff;padding:88px 0 120px}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(720px 380px at 82% -10%,rgba(201,162,39,.22),transparent 62%),
+  radial-gradient(520px 340px at 6% 108%,rgba(15,118,110,.45),transparent 60%);pointer-events:none}
+.hero .wrap{position:relative;text-align:right}
+.hero h1{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:clamp(46px,7.2vw,84px);font-weight:700;line-height:1.35;margin:0;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{max-width:640px;margin:20px 0 0;font-size:20px;line-height:1.8;color:#dce8e2}
+.hero-slim{padding:64px 0 84px}
+.hero-slim h1{font-size:clamp(34px,5.6vw,58px);max-width:820px}
+.hero-slim .lead{font-size:19px}
+.path-kicker{color:var(--gold);font-weight:700;font-size:15px}
+.path-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.path-meta span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600;color:#dce8e2}
+
+/* ===== Path page ===== */
+.icon-btn{display:none}
+.article-wrap{max-width:780px;margin:0 auto;padding-top:40px}
+.back-link{display:inline-block;font-weight:700;text-decoration:none;margin-bottom:22px}
+.back-link:hover{text-decoration:underline}
+.art-meta{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:14.5px;color:var(--muted)}
+.art-meta .cat{color:var(--emerald);font-weight:700}
+.art-body{margin-top:32px}
+.art-body .lead{font-size:19px;line-height:1.9}
+.art-body p{line-height:1.9}
+.art-body h2{font-size:24px;font-weight:800;margin:36px 0 14px}
+.path-steps-list{list-style:none;padding:0;margin:28px 0 0;counter-reset:st;display:grid;gap:16px}
+.path-steps-list>li{counter-increment:st;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;padding-inline-start:84px;position:relative}
+.path-steps-list>li::before{content:counter(st,arabic-indic);position:absolute;inset-inline-start:24px;top:22px;width:40px;height:40px;border-radius:50%;background:var(--emerald);color:#fff;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:800;font-size:19px;display:grid;place-items:center}
+.path-steps-list h3{font-size:20px;font-weight:800;line-height:1.6}
+.path-steps-list p{margin:8px 0 0;color:var(--muted)}
+.step-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.step-links a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;font-size:14.5px;padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--emerald)}
+.step-links a:hover{border-color:var(--gold);color:var(--gold-deep)}
+.step-links a.soon{color:var(--muted)}
+.step-links a .soon-badge{background:var(--gold-soft);color:var(--gold-deep);font-size:12px;font-weight:800;padding:1px 9px;border-radius:999px}
+.links-box{margin-top:36px;background:var(--gold-soft);border:1px solid #e8d9a8;border-radius:var(--radius);padding:24px 26px}
+.links-box h2{margin:0 0 8px;font-size:20px}
+.links-box p{margin:0 0 12px;color:var(--muted)}
+.links-box a{font-weight:700}
+.next-paths{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.next-paths a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;text-decoration:none;color:var(--ink)}
+.next-paths a:hover{border-color:var(--gold)}
+.next-paths a strong{display:block;font-size:17px;font-weight:800}
+.next-paths a span{font-size:14.5px;color:var(--muted)}
+
+/* Footer */
+footer{margin-top:80px;padding:52px 0 40px;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+.foot-grid h4{font-family:"IBM Plex Sans Arabic",sans-serif;color:var(--ink);margin:0 0 12px;font-size:16.5px}
+.foot-grid a{display:block;color:var(--muted);text-decoration:none;padding:4px 0;font-size:15.5px}
+.foot-grid a:hover{color:var(--emerald)}
+.foot-brand{display:flex;align-items:center;gap:10px;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:20px;font-weight:800;color:var(--ink)}
+.foot-brand img{width:38px;height:38px;border-radius:10px}
+.foot-brand em{font-style:normal;color:var(--gold)}
+.foot-grid p{color:var(--muted);margin:12px 0 0;font-size:15.5px;max-width:320px}
+.rights{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px;text-align:center;color:var(--muted)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:960px){
+  .topnav{display:none}.menu-btn{display:inline-flex}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .next-paths{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .topbar .wrap{gap:10px;padding-left:16px;padding-right:16px}
+  .brand{font-size:18px;gap:8px}
+  .brand img{width:36px;height:36px}
+  .top-actions{gap:8px}
+  .top-actions .btn-yt{display:none}
+  .hero-slim{padding:48px 0 64px}
+  .article-wrap{padding-top:28px}
+  .path-steps-list>li{padding:20px 18px;padding-inline-start:70px}
+  .path-steps-list>li::before{inset-inline-start:16px;top:20px;width:36px;height:36px;font-size:17px}
+  .foot-grid{grid-template-columns:1fr}
+  .btn-yt span{display:none}
+}
+@media print{.topbar{display:none}.hero-slim{background:none;color:#000;padding:20px 0}}
+</style>
+<script>(function(){try{var t=localStorage.getItem('sb-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){t='dark';}if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+</head>
+<body id="top">
+<header class="topbar">
+  <div class="wrap">
+    <a href="../index.html" class="brand"><img src="../assets/shadowbyteeg-avatar.webp" alt="Shadow Bytes"><span>shadowBytes <em>- eg</em></span></a>
+    <nav class="topnav" aria-label="التنقل الرئيسي">
+      <a href="../index.html">الرئيسية</a>
+      <a href="../index.html#tutorials">الشروحات</a>
+      <a href="../index.html#tools">الأدوات</a>
+      <a href="../articles.html">المقالات</a>
+      <a href="../index.html#channel">القناة</a>
+    </nav>
+    <div class="top-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي"><span class="theme-moon">☾</span><span class="theme-sun">☀</span></button>
+      <button type="button" class="icon-btn" id="search-btn" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <a class="btn btn-gold btn-sm btn-yt" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener"><span>اشترك في القناة</span> ▶</a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="القائمة">
+    <a href="../index.html">الرئيسية</a>
+    <a href="../index.html#tutorials">الشروحات</a>
+    <a href="../index.html#tools">الأدوات</a>
+    <a href="../articles.html">المقالات</a>
+    <a href="../index.html#channel">القناة</a>
+    <a class="btn btn-gold" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة ▶</a>
+  </nav>
+</header>
+
+<header class="hero hero-slim">
+  <div class="wrap">
+    <div class="path-kicker">مسار ٢ • صانع محتوى</div>
+    <h1>اصنع محتوى <em>بالذكاء الاصطناعي</em></h1>
+    <p class="lead">من الفكرة لفيديو جاهز للنشر — بأدوات الذكاء الاصطناعي. 6 خطوات، كل خطوة أداة بتكمل اللي قبلها، لحد ما يبقى عندك فيديو كامل.</p>
+    <div class="path-meta"><span>6 خطوات</span><span>من الفكرة للنشر</span><span>فيديو كامل في الآخر</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="article-wrap">
+    <a class="back-link" href="../index.html">→ رجوع للرئيسية</a>
+    <div class="art-body">
+      <p class="lead">صناعة المحتوى بالذكاء الاصطناعي مش أداة واحدة — هي سلسلة: سكربت، صور، صوت، فيديو، وبعدين تجميع. امشي الخطوات بالترتيب، وهتلاقي في آخر المسار فيديو عملته بإيدك من الصفر.</p>
+      <ol class="path-steps-list">
+        <li class="reveal">
+          <h3>اكتب السكربت مع ChatGPT</h3>
+          <p>كل فيديو بيبدأ من فكرة وسكربت. قول لـ ChatGPT فكرة الفيديو والجمهور اللي بتكلمه، واطلب منه سكربت قصير بهوك في أول سطر وخاتمة واضحة — وراجع الكلام بنفسك قبل ما تكمل.</p>
+          <div class="step-links"><a href="../tools/chatgpt.html">صفحة أداة ChatGPT ←</a><a class="soon" href="../index.html#tutorials">إزاي تستخدم ChatGPT صح؟ 7 حيل للمبتدئين <span class="soon-badge">قريبًا</span></a></div>
+        </li>
+        <li class="reveal">
+          <h3>ولّد صور سينمائية مع Midjourney</h3>
+          <p>السكربت محتاج مشاهد. اكتب وصف لكل مشهد — الإضاءة، الألوان، زاوية الكاميرا — وخلي Midjourney يحوّل الوصف لصور سينمائية تليق بالفيديو بتاعك.</p>
+          <div class="step-links"><a href="../tools/midjourney.html">صفحة أداة Midjourney ←</a><a class="soon" href="../index.html#tutorials">حوّل صورتك لصورة سينمائية بـ Midjourney <span class="soon-badge">قريبًا</span></a></div>
+        </li>
+        <li class="reveal">
+          <h3>جرّب Leonardo AI للصور</h3>
+          <p>لو عايز بديل أو صور بأنماط مختلفة — رسم، كرتون، أو واقعي — جرّب Leonardo AI على نفس أوصاف المشاهد، وقارن النتيجة مع Midjourney واختار الأقوى لكل مشهد.</p>
+          <div class="step-links"><a href="../tools/leonardo-ai.html">صفحة أداة Leonardo AI ←</a></div>
+        </li>
+        <li class="reveal">
+          <h3>حوّل النص لفيديو مع Runway</h3>
+          <p>دي الخطوة اللي بتخلي الصور تتحرك: خد وصف المشهد أو الصورة نفسها، واطلب من Runway يحوّلها لمقطع فيديو قصير — حركة كاميرا، أو حركة في المشهد نفسه.</p>
+          <div class="step-links"><a href="../tools/runway.html">صفحة أداة Runway ←</a><a class="soon" href="../index.html#tutorials">اعمل فيديو كامل من نص واحد بـ Runway <span class="soon-badge">قريبًا</span></a></div>
+        </li>
+        <li class="reveal">
+          <h3>التعليق الصوتي العربي مع ElevenLabs</h3>
+          <p>خد نص السكربت وحطّه في ElevenLabs، واختار صوت عربي طبيعي يناسب موضوع الفيديو. اسمع النتيجة كاملة قبل ما تعتمدها — النطق العربي لازم يتراجع ودنك.</p>
+          <div class="step-links"><a href="../tools/elevenlabs.html">صفحة أداة ElevenLabs ←</a><a class="soon" href="../index.html#tutorials">صوت عربي طبيعي بالذكاء الاصطناعي مع ElevenLabs <span class="soon-badge">قريبًا</span></a></div>
+        </li>
+        <li class="reveal">
+          <h3>اجمع كل ده في فيديو موشن جرافيك كامل</h3>
+          <p>عندك سكربت وصور وصوت وفيديو — دلوقتي محتاج طريقة تجمعهم في فيديو واحد منظم. مهارة Muse Video Production بتحوّل Muse لفريق إنتاج كامل يمشي معاك من الفكرة لحد فيديو جاهز للنشر.</p>
+          <div class="step-links"><a href="../articles/muse-video-production-v24.html">اقرأ: مهارة واحدة تعمل فيديو موشن جرافيك كامل ←</a></div>
+        </li>
+      </ol>
+      <div class="links-box">
+        <h2>خلّصت المسار؟ كمّل</h2>
+        <p>دلوقتي بتعرف تعمل فيديو كامل — الخطوة الجاية إنك تحترف: أوامر أقوى، سير عمل ثابت، ومشاريع أكبر.</p>
+        <div class="next-paths">
+          <a href="start-from-zero.html"><strong>ابدأ من الصفر ←</strong><span>مسار ١ • راجع الأساسيات لو في خطوة فاتتك</span></a>
+          <a href="from-usage-to-pro.html"><strong>من الاستخدام للاحتراف ←</strong><span>مسار ٣ • أوامر متقدمة وسير عمل احترافي</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="../assets/shadowbyteeg-avatar.webp" alt="Shadow Bytes"><span>shadowBytes <em>- eg</em></span></div>
+        <p>كل ما يخص الذكاء الاصطناعي — شروحات تعليمية وأدوات ومسارات تعلم، بالعربي.</p>
+      </div>
+      <div>
+        <h4>الأقسام</h4>
+        <a href="../index.html">الرئيسية</a>
+        <a href="../index.html#tutorials">الشروحات</a>
+        <a href="../index.html#tools">الأدوات</a>
+        <a href="../articles.html">المقالات</a>
+      </div>
+      <div>
+        <h4>تعلّم</h4>
+        <a href="../index.html#paths">مسارات التعلم</a>
+        <a href="../index.html#top-watched">الأكثر مشاهدة</a>
+        <a href="../index.html#channel">القناة</a>
+      </div>
+      <div>
+        <h4>القناة</h4>
+        <a href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">يوتيوب — shadowBytes - eg</a>
+        <a href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة</a>
+        <a href="../index.html#news">آخر التحديثات</a>
+      </div>
+    </div>
+    <p class="rights" dir="ltr">© 2026 shadowBytes - eg. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+var menuBtn=document.getElementById('menu-btn');
+var mobileNav=document.getElementById('mobile-nav');
+function setMenu(open){
+  if(!mobileNav)return;
+  mobileNav.classList.toggle('open',open);
+  if(menuBtn)menuBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(menuBtn){menuBtn.addEventListener('click',function(){setMenu(!mobileNav.classList.contains('open'));});}
+if(mobileNav){mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+var searchBtn=document.getElementById('search-btn');
+var heroSearch=document.getElementById('hero-search');
+if(searchBtn&&heroSearch){searchBtn.addEventListener('click',function(){heroSearch.scrollIntoView({behavior:'smooth',block:'center'});heroSearch.focus();});}
+var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+<script>(function(){var btn=document.getElementById('theme-toggle');var root=document.documentElement;function sync(){var d=root.getAttribute('data-theme')==='dark';if(btn){btn.setAttribute('aria-pressed',d?'true':'false');}}function apply(t){if(t==='dark'){root.setAttribute('data-theme','dark');}else{root.removeAttribute('data-theme');}try{localStorage.setItem('sb-theme',t);}catch(e){}try{window.dispatchEvent(new CustomEvent('sb-theme-change',{detail:{theme:t}}));}catch(e){}sync();}if(btn){btn.addEventListener('click',function(){apply(root.getAttribute('data-theme')==='dark'?'light':'dark');});}sync();})();</script>
+<script>
+/* عداد المشاهدات — بيبعت مسار الصفحة لـ /api/view مرة واحدة عند التحميل.
+   فشل صامت: لو الـ Function لسه متنشرتش (404) مفيش أي أثر على الصفحة. */
+(function(){try{fetch('/api/view',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({path:location.pathname})}).catch(function(){});}catch(e){}})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e8ff3ba27315439896435540c8ade742"}'></script>
+</body>
+</html>
