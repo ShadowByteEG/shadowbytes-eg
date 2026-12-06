@@ -618,6 +618,7 @@ footer{margin-top:80px;padding:52px 0 40px;border-top:1px solid var(--line)}
     <div class="newsletter reveal">
       <h2>اطلب شرح</h2>
       <p>في موضوع نفسك نشرحه؟ ابعت طلبك وهنجهزه في أقرب شرح.</p>
+      <!-- «اطلب شرح» بيوصل دلوقتي لـ Pages Function /api/request (بتخزّن في KV). المسار الاحتياطي: Formspree (ID xaejyvbe). -->
       <form class="req-form" id="req-form" novalidate>
         <input type="text" id="req-topic" name="topic" placeholder="إيه الموضوع اللي عايز شرحه؟" aria-label="الموضوع المطلوب شرحه" maxlength="200" required>
         <input type="text" id="req-name" name="name" placeholder="اسمك (اختياري)" aria-label="الاسم (اختياري)" maxlength="100">
@@ -633,6 +634,7 @@ footer{margin-top:80px;padding:52px 0 40px;border-top:1px solid var(--line)}
     <div class="newsletter reveal">
       <h2>النشرة الأسبوعية</h2>
       <p>شرح جديد وأداة جديدة كل أسبوع في بريدك — من غير إزعاج.</p>
+      <!-- النشرة بتوصل دلوقتي لـ Pages Function /api/subscribe (بتخزّن في KV). المسار الاحتياطي: Buttondown (username shadowbytes-eg). -->
       <form class="news-form" id="news-form">
         <input type="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني" required>
         <button type="submit" class="btn btn-gold">اشترك</button>
@@ -717,34 +719,14 @@ document.querySelectorAll('.pill').forEach(function(p){
   });
 });
 /* ============================================================================
-   النشرة البريدية — كود التوصيل الحي (للكوريدينيتور: يتحط في index.html)
-   ============================================================================
-   الاستبدال: الكتلة الحالية في index.html (السطور ~601-603):
-       var newsForm=document.getElementById('news-form');
-       var newsOk=document.getElementById('news-ok');
-       if(newsForm){newsForm.addEventListener('submit',function(e){e.preventDefault();newsForm.style.display='none';if(newsOk)newsOk.style.display='block';});}
-   تتبدّل بالكود ده كله (من `(function(){` لحد `})();`).
-
-   المسار الحي النهارده: Buttondown — POST form-encoded لـ
-   https://buttondown.com/api/emails/embed-subscribe/<username>
-   من غير API key في المتصفح. الإعداد الوحيد: بدّل BUTTONDOWN_USERNAME
-   تحت باسم مستخدم حساب Buttondown (شوف newsletter-SETUP.md).
-   لو الاسم لسه الـ placeholder، الفورم بيطلع رسالة خطأ بدل ما يفبرك نجاح.
-
-   ملحوظة صدق مهمة: الطلب بيتبعت بـ fetch mode:'no-cors' فالرد opaque —
-   وصول الطلب لـ Buttondown (مش قبوله) هو اللي بيعتبر نجاح هنا، وده
-   النمط القياسي للنقطة دي. التأكيد الحقيقي للمشترك هو إيميل الـ
-   double opt-in اللي Buttondown بيبعتهوله بعدها. مفيش نجاح مفبرك:
+   النشرة البريدية — المسار الحي: Pages Function /api/subscribe
+   (functions/api/subscribe.js — بتخزّن الإيميل في KV binding SUBSCRIBERS).
+   النجاح مؤكد من رد السيرفر نفسه (200 + {ok:true})، مش من وصول الطلب بس.
+   المسار الاحتياطي: Buttondown (username shadowbytes-eg) — شوف
+   newsletter-SETUP.md و newsletter-wiring-snippet.js لو احتجت ترجع له.
    أي فشل شبكة أو إيميل غلط بيطلع رسالة خطأ عربي وبيفضل الفورم ظاهر.
-
-   المسار المستقبلي (لما الـ Pages Function يتنشر — شوف newsletter-SETUP.md):
-   بدّل الـ endpoint والـ fetch بالسطور المعلَّقة في آخر الكود، والنجاح
-   هيبقى مؤكد من رد /api/subscribe نفسه (response.ok).
    ========================================================================== */
 (function () {
-  /* ▼▼▼ الإعداد الوحيد — بدّلها باسم مستخدم Buttondown ▼▼▼ */
-  var BUTTONDOWN_USERNAME = 'shadowbytes-eg';
-
   var newsForm = document.getElementById('news-form');
   var newsOk = document.getElementById('news-ok');
   if (!newsForm) return;
@@ -781,31 +763,7 @@ document.querySelectorAll('.pill').forEach(function(p){
       showError('اكتب بريد إلكتروني صحيح عشان نقدر نشتركك.');
       return;
     }
-    if (!BUTTONDOWN_USERNAME || BUTTONDOWN_USERNAME === 'BUTTONDOWN_USERNAME') {
-      showError('الاشتراك مش متاح دلوقتي — جرّب تاني قريب.');
-      return;
-    }
-
-    var endpoint =
-      'https://buttondown.com/api/emails/embed-subscribe/' +
-      encodeURIComponent(BUTTONDOWN_USERNAME);
     setBusy(true);
-    var body = new URLSearchParams({ email: email, embed: '1' });
-    fetch(endpoint, { method: 'POST', mode: 'no-cors', body: body })
-      .then(function () {
-        /* الطلب وصل Buttondown — هيبعت للمشترك إيميل تأكيد (double opt-in). */
-        newsForm.style.display = 'none';
-        if (newsOk) newsOk.style.display = 'block';
-      })
-      .catch(function () {
-        showError('حصلت مشكلة في الاتصال — اتأكد من النت وجرّب تاني.');
-        setBusy(false);
-      });
-  });
-})();
-
-/* ---- المسار المستقبلي: Pages Function (بعد ما يتنشر، شوف newsletter-SETUP.md) ----
-   بدّل الـ fetch اللي فوق بده:
     fetch('/api/subscribe', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
@@ -813,15 +771,20 @@ document.querySelectorAll('.pill').forEach(function(p){
     })
       .then(function (res) {
         if (!res.ok) throw new Error('subscribe failed');
+        return res.json();
+      })
+      .then(function (data) {
+        if (!data || data.ok !== true) throw new Error('subscribe failed');
         newsForm.style.display = 'none';
         if (newsOk) newsOk.style.display = 'block';
       })
       .catch(function () {
-        showError('حصلت مشكلة في الاشتراك — جرّب تاني.');
+        showError('حصلت مشكلة في الاشتراك — اتأكد من النت وجرّب تاني.');
         setBusy(false);
       });
-   هنا النجاح مؤكد من رد السيرفر نفسه، مش من وصول الطلب بس.
--------------------------------------------------------------------------------- */
+  });
+})();
+
 var io=new IntersectionObserver(function(entries){
   entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
 },{threshold:.12});
@@ -995,27 +958,13 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 </script>
 <script>
 /* ===== «اطلب شرح» — فورم طلب شرح جديد =====
-   المسار الحي النهارده: Formspree — POST JSON لـ
-   https://formspree.io/f/<FORM_ID> مع Accept: application/json،
-   من غير API key في المتصفح. الخطة المجانية: 50 طلب/شهر، والطلبات
-   بتتخزّن في داشبورد Formspree وبتتبعت إيميل لمحمد.
-   الإعداد لمرة واحدة (محمد):
-     1) حساب مجاني على https://formspree.io (بإيميله).
-     2) Create a new form → انسخ الـ Form ID (الحروف اللي بعد /f/ في الـ endpoint).
-     3) بدّل 'FORMSPREE_FORM_ID' تحت بالـ ID الحقيقي.
-   لو الـ ID لسه الـ placeholder، الفورم بيطلع رسالة خطأ بدل ما يفبرك نجاح.
-   النجاح هنا مؤكد من رد Formspree نفسه (JSON فيه ok:true أو success:true)،
-   مش من وصول الطلب بس. أي فشل بيطلع رسالة خطأ عربي وبيفضل الفورم ظاهر.
-
-   المسار المستقبلي: Pages Function (functions/api/request.js + نفس KV بتاع النشرة).
-   لما يتنشر (نفس خطوات النشر بتاعة /api/subscribe في newsletter-SETUP.md)،
-   بدّل الـ fetch بالبلوك المعلَّق في آخر الكود، والنجاح هيبقى مؤكد من رد
-   /api/request نفسه.
+   المسار الحي: Pages Function /api/request
+   (functions/api/request.js — بتخزّن الطلب في KV binding SUBSCRIBERS).
+   النجاح مؤكد من رد السيرفر نفسه (200 + {ok:true})، مش من وصول الطلب بس.
+   المسار الاحتياطي: Formspree (Form ID xaejyvbe) — لو احتجت ترجع له.
+   أي فشل بيطلع رسالة خطأ عربي وبيفضل الفورم ظاهر.
    ========================================================================== */
 (function () {
-  /* ▼▼▼ الإعداد الوحيد — بدّلها بالـ Form ID من Formspree ▼▼▼ */
-  var FORMSPREE_FORM_ID = 'xaejyvbe';
-
   var reqForm = document.getElementById('req-form');
   var reqOk = document.getElementById('req-ok');
   var reqErr = document.getElementById('req-err');
@@ -1048,44 +997,9 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
       if (topicInput) topicInput.focus();
       return;
     }
-    if (!FORMSPREE_FORM_ID || FORMSPREE_FORM_ID === 'FORMSPREE_FORM_ID') {
-      showError('طلب الشرح مش متاح دلوقتي — جرّب تاني قريب.');
-      return;
-    }
-
     var name = nameInput ? nameInput.value.trim() : '';
     var details = detailsInput ? detailsInput.value.trim() : '';
     setBusy(true);
-    fetch('https://formspree.io/f/' + encodeURIComponent(FORMSPREE_FORM_ID), {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({
-        topic: topic,
-        name: name,
-        details: details,
-        _subject: 'طلب شرح جديد — Shadow Bytes'
-      })
-    })
-      .then(function (res) {
-        return res.json().then(function (data) { return { res: res, data: data }; });
-      })
-      .then(function (pair) {
-        /* Formspree بيرجع {ok:true} أو {success:true} حسب النسخة — اقبل الاتنين. */
-        if (!pair.res.ok || !pair.data || (pair.data.ok !== true && pair.data.success !== true)) {
-          throw new Error('request failed');
-        }
-        reqForm.style.display = 'none';
-        if (reqOk) reqOk.style.display = 'block';
-      })
-      .catch(function () {
-        showError('حصلت مشكلة في إرسال الطلب — اتأكد من النت وجرّب تاني.');
-        setBusy(false);
-      });
-  });
-})();
-
-/* ---- المسار المستقبلي: Pages Function (بعد ما يتنشر، شوف newsletter-SETUP.md) ----
-   بدّل الـ fetch اللي فوق بده:
     fetch('/api/request', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
@@ -1104,8 +1018,9 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
         showError('حصلت مشكلة في إرسال الطلب — اتأكد من النت وجرّب تاني.');
         setBusy(false);
       });
-   هنا النجاح مؤكد من رد السيرفر نفسه، ومش محتاج FORMSPREE_FORM_ID خالص.
--------------------------------------------------------------------------------- */
+  });
+})();
+
 </script>
 <script>
 /* ===== «الأكثر مشاهدة» — ترتيب حي من عداد المشاهدات =====

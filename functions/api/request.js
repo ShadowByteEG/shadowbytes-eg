@@ -7,7 +7,8 @@
  *
  * Same KV binding as the newsletter endpoint (set in the Pages
  * dashboard, Settings -> Functions -> KV namespace bindings):
- * variable name `SUBSCRIBERS`, namespace `shadowbytes-eg-subscribers`.
+ * variable name `SUBSCRIBERS`, namespace `shadowbytes-eg-data`
+ * (ID cd6ccd0d489a4b179a1c12417777c82f).
  *
  * Email notification: optional via Resend (free tier ~100/day), gated
  * on the same three secrets as subscribe.js — if they are unset, the
@@ -22,12 +23,10 @@
  *     owner's own address — fine for notifying Mohammed himself).
  * Notification is best-effort: it never fails the request.
  *
- * DEPLOY CAVEAT: this Function does NOT go live with the project's
- * current deploy helper (`pages_deploy.py` skips `functions/`). See
- * `../newsletter-SETUP.md` for the deploy step that is still needed
- * (same steps as /api/subscribe). Until then the homepage form uses
- * Formspree (see the "اطلب شرح" script block in `../index.html`);
- * this Function is the future path, not the live one.
+ * DEPLOY: this Function goes live with the project's git integration —
+ * every push to `main` on ShadowByteEG/shadowbytes-eg auto-deploys to
+ * Cloudflare Pages, `functions/` included. The homepage form uses this
+ * endpoint live since 2026-12-07; Formspree remains as backup.
  */
 
 const MAX_TOPIC_LEN = 300;
