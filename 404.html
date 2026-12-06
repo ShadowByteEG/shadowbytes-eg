@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="الصفحة مش موجودة — ارجع للرئيسية أو تصفح مقالات Shadow Bytes.">
+<meta property="og:title" content="الصفحة مش موجودة | Shadow Bytes">
+<meta property="og:description" content="الرابط اللي جيت منه مش موجود أو اتنقل — ارجع للرئيسية أو تصفح مقالات Shadow Bytes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shadowbytes-eg.pages.dev/404">
+<meta property="og:image" content="https://shadowbytes-eg.pages.dev/assets/og-image.jpg">
+<meta property="og:image:alt" content="shadowBytes - eg — كل ما يخص الذكاء الاصطناعي">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="الصفحة مش موجودة | Shadow Bytes">
+<meta name="twitter:description" content="الرابط اللي جيت منه مش موجود أو اتنقل — ارجع للرئيسية أو تصفح مقالات Shadow Bytes.">
+<meta name="twitter:image" content="https://shadowbytes-eg.pages.dev/assets/og-image.jpg">
+<meta name="theme-color" content="#06231F">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/shadowbyteeg-avatar.webp">
+<title>الصفحة مش موجودة | Shadow Bytes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF7F0; --surface:#ffffff; --ink:#141413; --muted:#5c665f; --line:#e4ddcd;
+  --emerald:#0F766E; --emerald-deep:#06231F; --emerald-band:#0A2E28;
+  --gold:#C9A227; --gold-deep:#8a6d1a; --gold-soft:#f7ecd0;
+  --red:#B42318;
+  --radius:16px;
+}
+/* ===== Dark mode ===== */
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#081713; --surface:#122B25; --ink:#F3EBD8; --muted:#A7B8AE; --line:#26443A;
+  --emerald:#2DD4BF; --emerald-deep:#0A2E28; --emerald-band:#0D3A31;
+  --gold:#C9A227; --gold-deep:#E3C766; --gold-soft:#2E2A12;
+  --red:#B42318;
+  --radius:16px;
+}
+/* Theme toggle */
+.theme-toggle{flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:19px;line-height:1;padding:0}
+.theme-toggle:hover{border-color:var(--gold);color:var(--gold-deep)}
+.theme-toggle .theme-sun{display:none}
+html[data-theme="dark"] .theme-toggle .theme-moon{display:none}
+html[data-theme="dark"] .theme-toggle .theme-sun{display:inline}
+/* Dark-mode fixes for hardcoded light colors */
+html[data-theme="dark"] .topbar{background:rgba(8,23,19,.96)}
+html[data-theme="dark"] .topnav a:hover,html[data-theme="dark"] .topnav a:focus-visible{background:#1B352D}
+html[data-theme="dark"] .btn-emerald{color:#06231F}
+html[data-theme="dark"] .btn-emerald:hover{background:#5EEAD4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;font-size:17px;line-height:1.7;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.4;margin:0}
+a{color:var(--emerald)}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--gold-soft);color:var(--ink)}
+
+/* ===== Header ===== */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(250,247,240,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-family:"IBM Plex Sans Arabic",sans-serif;font-size:21px;font-weight:800;white-space:nowrap}
+.brand img{width:42px;height:42px;border-radius:12px;flex:none}
+.brand em{font-style:normal;color:var(--gold)}
+.topnav{display:flex;align-items:center;gap:2px;margin-inline-start:10px}
+.topnav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15.5px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.topnav a:hover,.topnav a:focus-visible{background:#eef0e6;color:var(--emerald);outline:none}
+.top-actions{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 26px;border-radius:999px;font:700 16px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:#1d2b3a}
+.btn-gold:hover{background:#d9b23a}
+.btn-emerald{background:var(--emerald);color:#fff}
+.btn-emerald:hover{background:#0d8a7d}
+.btn-sm{padding:9px 20px;font-size:15px}
+.menu-btn{display:none;flex:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:var(--surface);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.menu-btn span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:var(--paper);padding:8px 24px 14px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:11px 4px;text-decoration:none;color:var(--ink);font-weight:600;border-bottom:1px solid var(--line)}
+.mobile-nav a:last-child{border-bottom:0}
+.mobile-nav .btn{margin-top:12px;width:100%}
+
+/* ===== 404 ===== */
+.notfound{max-width:720px;margin:0 auto;padding:96px 0 40px;text-align:center}
+.notfound .code{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:clamp(96px,20vw,180px);font-weight:700;line-height:1;color:var(--gold)}
+.notfound h1{font-size:clamp(28px,4.5vw,40px);font-weight:800;margin-top:8px}
+.notfound p{color:var(--muted);font-size:18px;margin:18px auto 0;max-width:520px}
+.notfound .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
+
+/* ===== Footer ===== */
+footer{margin-top:80px;padding:52px 0 40px;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+.foot-grid h4{font-family:"IBM Plex Sans Arabic",sans-serif;color:var(--ink);margin:0 0 12px;font-size:16.5px}
+.foot-grid a{display:block;color:var(--muted);text-decoration:none;padding:4px 0;font-size:15.5px}
+.foot-grid a:hover{color:var(--emerald)}
+.foot-brand{display:flex;align-items:center;gap:10px;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:20px;font-weight:800;color:var(--ink)}
+.foot-brand img{width:38px;height:38px;border-radius:10px}
+.foot-brand em{font-style:normal;color:var(--gold)}
+.foot-grid p{color:var(--muted);margin:12px 0 0;font-size:15.5px;max-width:320px}
+.rights{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px;text-align:center;color:var(--muted)}
+
+@media (max-width:960px){
+  .topnav{display:none}.menu-btn{display:inline-flex}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .topbar .wrap{gap:10px;padding-left:16px;padding-right:16px}
+  .brand{font-size:18px;gap:8px}
+  .brand img{width:36px;height:36px}
+  .top-actions{gap:8px}
+  .top-actions .btn-yt{display:none}
+  .foot-grid{grid-template-columns:1fr}
+  .notfound{padding:64px 0 24px}
+  .btn-yt span{display:none}
+}
+</style>
+<script>(function(){try{var t=localStorage.getItem('sb-theme');if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){t='dark';}if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+</head>
+<body id="top">
+<header class="topbar">
+  <div class="wrap">
+    <a href="/" class="brand"><img src="/assets/shadowbyteeg-avatar.webp" alt="Shadow Bytes"><span>shadowBytes <em>- eg</em></span></a>
+    <nav class="topnav" aria-label="التنقل الرئيسي">
+      <a href="/">الرئيسية</a>
+      <a href="/#tutorials">الشروحات</a>
+      <a href="/#tools">الأدوات</a>
+      <a href="/#news">الأخبار</a>
+      <a href="/#channel">القناة</a>
+    </nav>
+    <div class="top-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي"><span class="theme-moon">☾</span><span class="theme-sun">☀</span></button>
+      <a class="btn btn-gold btn-sm btn-yt" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener"><span>اشترك في القناة</span> ▶</a>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="القائمة">
+    <a href="/">الرئيسية</a>
+    <a href="/#tutorials">الشروحات</a>
+    <a href="/#tools">الأدوات</a>
+    <a href="/#news">الأخبار</a>
+    <a href="/#channel">القناة</a>
+    <a class="btn btn-gold" href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة ▶</a>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="notfound">
+    <div class="code" dir="ltr">404</div>
+    <h1>الصفحة مش موجودة</h1>
+    <p>الرابط اللي جيت منه مش موجود أو اتنقل — متقلقش، كل شروحاتنا ومقالاتنا لسه موجودة، وهتلاقيها من هنا.</p>
+    <div class="actions">
+      <a class="btn btn-emerald" href="/">الرجوع للرئيسية</a>
+      <a class="btn btn-gold" href="/articles">تصفح المقالات</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="/assets/shadowbyteeg-avatar.webp" alt="Shadow Bytes"><span>shadowBytes <em>- eg</em></span></div>
+        <p>كل ما يخص الذكاء الاصطناعي — شروحات تعليمية وأدوات ومسارات تعلم، بالعربي.</p>
+      </div>
+      <div>
+        <h4>الأقسام</h4>
+        <a href="/">الرئيسية</a>
+        <a href="/#tutorials">الشروحات</a>
+        <a href="/#tools">الأدوات</a>
+        <a href="/#news">الأخبار</a>
+        <a href="/articles">المقالات</a>
+      </div>
+      <div>
+        <h4>تعلّم</h4>
+        <a href="/#paths">مسارات التعلم</a>
+        <a href="/#top-watched">الأكثر مشاهدة</a>
+        <a href="/#channel">القناة</a>
+      </div>
+      <div>
+        <h4>القناة</h4>
+        <a href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">يوتيوب — shadowBytes - eg</a>
+        <a href="https://www.youtube.com/@shadowbytes-eg" target="_blank" rel="noopener">اشترك في القناة</a>
+        <a href="/#news">آخر التحديثات</a>
+      </div>
+    </div>
+    <p class="rights" dir="ltr">© 2026 shadowBytes - eg. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+var menuBtn=document.getElementById('menu-btn');
+var mobileNav=document.getElementById('mobile-nav');
+function setMenu(open){
+  if(!mobileNav)return;
+  mobileNav.classList.toggle('open',open);
+  if(menuBtn)menuBtn.setAttribute('aria-expanded',open?'true':'false');
+}
+if(menuBtn){menuBtn.addEventListener('click',function(){setMenu(!mobileNav.classList.contains('open'));});}
+if(mobileNav){mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+</script>
+<script>(function(){var btn=document.getElementById('theme-toggle');var root=document.documentElement;function sync(){var d=root.getAttribute('data-theme')==='dark';if(btn){btn.setAttribute('aria-pressed',d?'true':'false');}}function apply(t){if(t==='dark'){root.setAttribute('data-theme','dark');}else{root.removeAttribute('data-theme');}try{localStorage.setItem('sb-theme',t);}catch(e){}try{window.dispatchEvent(new CustomEvent('sb-theme-change',{detail:{theme:t}}));}catch(e){}sync();}if(btn){btn.addEventListener('click',function(){apply(root.getAttribute('data-theme')==='dark'?'light':'dark');});}sync();})();</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e8ff3ba27315439896435540c8ade742"}'></script>
+</body>
+</html>
